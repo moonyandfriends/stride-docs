@@ -1,0 +1,8 @@
+{
+  "pages": [
+    { "slug": "getting-started", "title": "Getting Started" },
+    { "slug": "liquid-staking", "title": "Liquid Staking" },
+    { "slug": "architecture", "title": "Architecture" },
+    { "slug": "integration", "title": "Integration Guide" }
+  ]
+}
