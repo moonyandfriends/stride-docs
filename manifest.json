@@ -1,8 +1,180 @@
 {
   "pages": [
-    { "slug": "getting-started", "title": "Getting Started" },
-    { "slug": "liquid-staking", "title": "Liquid Staking" },
-    { "slug": "architecture", "title": "Architecture" },
-    { "slug": "integration", "title": "Integration Guide" }
+    {
+      "slug": "1-overview",
+      "title": "Overview"
+    },
+    {
+      "slug": "2-getting-started",
+      "title": "Getting Started"
+    },
+    {
+      "slug": "2-1-building-and-installing",
+      "title": "Building and Installing"
+    },
+    {
+      "slug": "2-2-running-localstride",
+      "title": "Running LocalStride"
+    },
+    {
+      "slug": "2-3-running-dockernet",
+      "title": "Running DockerNet"
+    },
+    {
+      "slug": "3-core-concepts",
+      "title": "Core Concepts"
+    },
+    {
+      "slug": "3-1-liquid-staking-overview",
+      "title": "Liquid Staking Overview"
+    },
+    {
+      "slug": "3-2-host-zones",
+      "title": "Host Zones"
+    },
+    {
+      "slug": "3-3-epochs-and-time-based-operations",
+      "title": "Epochs and Time-Based Operations"
+    },
+    {
+      "slug": "3-4-redemption-rates-and-safety-bounds",
+      "title": "Redemption Rates and Safety Bounds"
+    },
+    {
+      "slug": "3-5-interchain-accounts-ica",
+      "title": "Interchain Accounts (ICA)"
+    },
+    {
+      "slug": "3-6-interchain-queries-icq",
+      "title": "Interchain Queries (ICQ)"
+    },
+    {
+      "slug": "4-architecture",
+      "title": "Architecture"
+    },
+    {
+      "slug": "4-1-application-structure",
+      "title": "Application Structure"
+    },
+    {
+      "slug": "4-2-module-overview",
+      "title": "Module Overview"
+    },
+    {
+      "slug": "4-3-ibc-middleware-stack",
+      "title": "IBC Middleware Stack"
+    },
+    {
+      "slug": "4-4-keeper-dependencies",
+      "title": "Keeper Dependencies"
+    },
+    {
+      "slug": "4-5-transaction-processing",
+      "title": "Transaction Processing"
+    },
+    {
+      "slug": "5-stakeibc-module",
+      "title": "StakeIBC Module"
+    },
+    {
+      "slug": "5-1-liquid-staking-flow",
+      "title": "Liquid Staking Flow"
+    },
+    {
+      "slug": "5-2-lsm-liquid-staking",
+      "title": "LSM Liquid Staking"
+    },
+    {
+      "slug": "5-3-redemption-and-claiming",
+      "title": "Redemption and Claiming"
+    },
+    {
+      "slug": "5-4-validator-management",
+      "title": "Validator Management"
+    },
+    {
+      "slug": "5-5-epoch-driven-operations",
+      "title": "Epoch-Driven Operations"
+    },
+    {
+      "slug": "5-6-ica-callback-system",
+      "title": "ICA Callback System"
+    },
+    {
+      "slug": "5-7-trade-routes",
+      "title": "Trade Routes"
+    },
+    {
+      "slug": "5-8-autopilot-module",
+      "title": "Autopilot Module"
+    },
+    {
+      "slug": "6-development-and-testing",
+      "title": "Development and Testing"
+    },
+    {
+      "slug": "6-1-build-system",
+      "title": "Build System"
+    },
+    {
+      "slug": "6-2-testing-infrastructure",
+      "title": "Testing Infrastructure"
+    },
+    {
+      "slug": "6-3-dockernet-integration-tests",
+      "title": "DockerNet Integration Tests"
+    },
+    {
+      "slug": "6-4-state-export-testing",
+      "title": "State-Export Testing"
+    },
+    {
+      "slug": "6-5-cicd-pipeline",
+      "title": "CI/CD Pipeline"
+    },
+    {
+      "slug": "7-upgrades-and-maintenance",
+      "title": "Upgrades and Maintenance"
+    },
+    {
+      "slug": "7-1-upgrade-system",
+      "title": "Upgrade System"
+    },
+    {
+      "slug": "7-2-writing-upgrade-handlers",
+      "title": "Writing Upgrade Handlers"
+    },
+    {
+      "slug": "7-3-testing-upgrades",
+      "title": "Testing Upgrades"
+    },
+    {
+      "slug": "7-4-version-management",
+      "title": "Version Management"
+    },
+    {
+      "slug": "8-reference",
+      "title": "Reference"
+    },
+    {
+      "slug": "8-1-cli-commands",
+      "title": "CLI Commands"
+    },
+    {
+      "slug": "8-2-module-parameters",
+      "title": "Module Parameters"
+    },
+    {
+      "slug": "8-3-error-types",
+      "title": "Error Types"
+    },
+    {
+      "slug": "8-4-data-structures",
+      "title": "Data Structures"
+    },
+    {
+      "slug": "8-5-external-dependencies",
+      "title": "External Dependencies"
+    }
   ]
 }
