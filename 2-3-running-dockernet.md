@@ -11,7 +11,7 @@ DockerNet is a comprehensive multi-chain development and testing environment tha
 
 DockerNet is the primary environment for integration testing liquid staking functionality across multiple host zones. For information about running a simple local Stride testnet, see [Running LocalStride](/2-2-running-localstride). For details on writing and running integration tests, see [DockerNet Integration Tests](/6-3-dockernet-integration-tests).
 
-Sources: [README.md20-27](https://github.com/moonyandfriends/stride/blob/fec6f9e4/README.md#L20-L27) [dockernet/README.md1-3](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/README.md#L1-L3)
+Sources: [README.md20-27](https://github.com/Stride-Labs/stride/blob/fec6f9e4/README.md#L20-L27) [dockernet/README.md1-3](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/README.md#L1-L3)
 
 ## Architecture Overview
 
@@ -28,7 +28,7 @@ DockerNet orchestrates multiple blockchain networks and supporting infrastructur
 - **1 Hermes relayer**: Handles IBC packets and Interchain Queries (ICQ)
 - **Multiple Go relayers**: One per host chain for IBC packet relay
 
-Sources: [dockernet/docker-compose.yml1-303](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/docker-compose.yml#L1-L303) [README.md23-24](https://github.com/moonyandfriends/stride/blob/fec6f9e4/README.md#L23-L24) [dockernet/config.sh35-40](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/config.sh#L35-L40)
+Sources: [dockernet/docker-compose.yml1-303](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/docker-compose.yml#L1-L303) [README.md23-24](https://github.com/Stride-Labs/stride/blob/fec6f9e4/README.md#L23-L24) [dockernet/config.sh35-40](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/config.sh#L35-L40)
 
 ## Quick Start
 
@@ -64,7 +64,7 @@ make stop-docker
 
 This stops all containers and preserves state in `dockernet/state/`.
 
-Sources: [README.md27-56](https://github.com/moonyandfriends/stride/blob/fec6f9e4/README.md#L27-L56) [Makefile](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile)
+Sources: [README.md27-56](https://github.com/Stride-Labs/stride/blob/fec6f9e4/README.md#L27-L56) [Makefile](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile)
 
 ## Build System and Binary Flags
 
@@ -97,7 +97,7 @@ The `build.sh` script performs the following for each chain:
 2. **Docker image build**: Creates a Docker image using chain-specific Dockerfiles
 3. **Binary placement**: Moves built binaries to `build/` directory
 
-Sources: [dockernet/build.sh11-69](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/build.sh#L11-L69) [README.md33-56](https://github.com/moonyandfriends/stride/blob/fec6f9e4/README.md#L33-L56)
+Sources: [dockernet/build.sh11-69](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/build.sh#L11-L69) [README.md33-56](https://github.com/Stride-Labs/stride/blob/fec6f9e4/README.md#L33-L56)
 
 ## Chain Configuration System
 
@@ -141,7 +141,7 @@ GAIA_RPC_PORT=26557
 
 These shortened durations allow rapid testing of epoch-triggered operations.
 
-Sources: [dockernet/config.sh121-136](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/config.sh#L121-L136) [dockernet/config.sh180-217](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/config.sh#L180-L217)
+Sources: [dockernet/config.sh121-136](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/config.sh#L121-L136) [dockernet/config.sh180-217](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/config.sh#L180-L217)
 
 ## Chain Initialization Process
 
@@ -175,7 +175,7 @@ The `set_host_genesis` function modifies the genesis file to:
 - Configure LSM parameters (Gaia only): validator bond factor, liquid staking caps
 - Harshen slashing parameters for testing
 
-Sources: [dockernet/src/init\_chain.sh34-96](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/src/init_chain.sh#L34-L96) [dockernet/src/init\_chain.sh98-141](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/src/init_chain.sh#L98-L141) [dockernet/src/init\_chain.sh172-389](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/src/init_chain.sh#L172-L389)
+Sources: [dockernet/src/init\_chain.sh34-96](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/src/init_chain.sh#L34-L96) [dockernet/src/init\_chain.sh98-141](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/src/init_chain.sh#L98-L141) [dockernet/src/init\_chain.sh172-389](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/src/init_chain.sh#L172-L389)
 
 ## IBC Relayer Configuration
 
@@ -219,7 +219,7 @@ chains:
     gas-prices: 0.01uatom
 ```
 
-Sources: [dockernet/src/start\_relayers.sh1-35](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/src/start_relayers.sh#L1-L35) [dockernet/config.sh316-384](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/config.sh#L316-L384)
+Sources: [dockernet/src/start\_relayers.sh1-35](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/src/start_relayers.sh#L1-L35) [dockernet/config.sh316-384](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/config.sh#L316-L384)
 
 ## Running Integration Tests
 
@@ -271,7 +271,7 @@ Each test suite receives:
 - `CHAIN_NAME`: Host chain being tested (GAIA, JUNO, OSMO, etc.)
 - `TRANSFER_CHANNEL_NUMBER`: The channel index for IBC transfers
 
-Sources: [dockernet/tests/integration\_tests.bats1-396](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L1-L396) [dockernet/tests/run\_all\_tests.sh1-11](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/run_all_tests.sh#L1-L11) [README.md63-77](https://github.com/moonyandfriends/stride/blob/fec6f9e4/README.md#L63-L77)
+Sources: [dockernet/tests/integration\_tests.bats1-396](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L1-L396) [dockernet/tests/run\_all\_tests.sh1-11](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/run_all_tests.sh#L1-L11) [README.md63-77](https://github.com/Stride-Labs/stride/blob/fec6f9e4/README.md#L63-L77)
 
 ## Helper Functions and Utilities
 
@@ -310,7 +310,7 @@ ibc_denom=$(GET_IBC_DENOM STRIDE channel-0 uatom)
 AVOID_EPOCH_BOUNDARY day 30
 ```
 
-Sources: [dockernet/config.sh416-633](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/config.sh#L416-L633)
+Sources: [dockernet/config.sh416-633](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/config.sh#L416-L633)
 
 ## Logging and Debugging
 
@@ -373,7 +373,7 @@ dockernet/state/
 
 This state persists between `make start-docker` and `make stop-docker` commands, allowing you to resume testing without re-initializing.
 
-Sources: [dockernet/config.sh6-17](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/config.sh#L6-L17) [.gitignore18-21](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.gitignore#L18-L21)
+Sources: [dockernet/config.sh6-17](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/config.sh#L6-L17) [.gitignore18-21](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.gitignore#L18-L21)
 
 ## Test Account Mnemonics
 
@@ -425,7 +425,7 @@ strided tx stakeibc liquid-stake 1000000 uatom --from val1
 gaiad tx bank send cosmos1... cosmos2... 1000000uatom --from gval1
 ```
 
-Sources: [dockernet/config.sh149-191](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/config.sh#L149-L191) [README.md57-62](https://github.com/moonyandfriends/stride/blob/fec6f9e4/README.md#L57-L62)
+Sources: [dockernet/config.sh149-191](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/config.sh#L149-L191) [README.md57-62](https://github.com/Stride-Labs/stride/blob/fec6f9e4/README.md#L57-L62)
 
 ## Docker Compose Service Reference
 
@@ -461,7 +461,7 @@ Each relayer runs continuously with `restart: always`:
 - `relayer-osmo`: Relays stride-osmo path
 - `hermes`: Handles ICQ queries
 
-Sources: [dockernet/docker-compose.yml1-303](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/docker-compose.yml#L1-L303) [dockernet/config.sh180-313](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/config.sh#L180-L313)
+Sources: [dockernet/docker-compose.yml1-303](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/docker-compose.yml#L1-L303) [dockernet/config.sh180-313](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/config.sh#L180-L313)
 
 ## Advanced Configuration
 
@@ -507,4 +507,4 @@ Or use the environment variable:
 ALL_HOST_CHAINS=true make start-docker-all build=sgjoter
 ```
 
-Sources: [dockernet/README.md4-176](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/README.md#L4-L176) [dockernet/config.sh35-40](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/config.sh#L35-L40)
+Sources: [dockernet/README.md4-176](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/README.md#L4-L176) [dockernet/config.sh35-40](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/config.sh#L35-L40)

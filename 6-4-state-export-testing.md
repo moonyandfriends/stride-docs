@@ -20,7 +20,7 @@ State-export testing creates a local testnet that mirrors mainnet state at a spe
 
 This methodology provides high-fidelity testing that cannot be achieved with synthetic test data, catching edge cases related to accumulated state, deprecated fields, and migration logic.
 
-**Sources**: [testutil/localstride/README.md75-175](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/README.md#L75-L175) [Makefile231-254](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L231-L254)
+**Sources**: [testutil/localstride/README.md75-175](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/README.md#L75-L175) [Makefile231-254](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L231-L254)
 
 ---
 
@@ -30,7 +30,7 @@ This methodology provides high-fidelity testing that cannot be achieved with syn
 <svg xmlns="http://www.w3.org/2000/svg" id="mermaid-ac6p7r3b81s" aria-roledescription="flowchart-v2" class="flowchart" style="font-family:ui-sans-serif,-apple-system,system-ui,Segoe UI,Helvetica;font-size:16px;fill:#333;max-width:100%;touch-action:none;user-select:none;cursor:grab;min-height:fit-content;max-height:100%"><style>@keyframes edge-animation-frame{0%{stroke-dashoffset:0}}@keyframes dash{to{stroke-dashoffset:0}}#mermaid-ac6p7r3b81s .edge-thickness-normal{stroke-width:1px}#mermaid-ac6p7r3b81s .edge-pattern-solid{stroke-dasharray:0}#mermaid-ac6p7r3b81s .marker{fill:#999;stroke:#999}#mermaid-ac6p7r3b81s .marker.cross{stroke:#999}#mermaid-ac6p7r3b81s .label,#mermaid-ac6p7r3b81s svg{font-family:ui-sans-serif,-apple-system,system-ui,Segoe UI,Helvetica}#mermaid-ac6p7r3b81s svg{font-size:16px}#mermaid-ac6p7r3b81s .label{color:#333}#mermaid-ac6p7r3b81s .node circle,#mermaid-ac6p7r3b81s .node path,#mermaid-ac6p7r3b81s .node rect{fill:#fff;stroke:#ddd;stroke-width:1px}#mermaid-ac6p7r3b81s .node .label{text-align:center}#mermaid-ac6p7r3b81s .flowchart-link{stroke:#999;fill:none}#mermaid-ac6p7r3b81s .cluster rect{fill:#f8f8f8;stroke:#ddd;stroke-width:1px}#mermaid-ac6p7r3b81s :root{--mermaid-font-family:&quot;trebuchet ms&quot;,verdana,arial,sans-serif}</style><marker id="mermaid-ac6p7r3b81s_flowchart-v2-pointEnd" class="marker flowchart-v2" orient="auto"><path d="m0 0 10 5-10 5z" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-ac6p7r3b81s_flowchart-v2-pointStart" class="marker flowchart-v2" orient="auto"><path d="m0 5 10 5V0z" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-ac6p7r3b81s_flowchart-v2-circleEnd" class="marker flowchart-v2" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-ac6p7r3b81s_flowchart-v2-circleStart" class="marker flowchart-v2" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-ac6p7r3b81s_flowchart-v2-crossEnd" class="marker cross flowchart-v2" orient="auto"><path d="m1 1 9 9m0-9-9 9" class="arrowMarkerPath" style="stroke-width:2;stroke-dasharray:1,0"/></marker><marker id="mermaid-ac6p7r3b81s_flowchart-v2-crossStart" class="marker cross flowchart-v2" orient="auto"><path d="m1 1 9 9m0-9-9 9" class="arrowMarkerPath" style="stroke-width:2;stroke-dasharray:1,0"/></marker><g class="root"><g class="clusters"><path id="subGraph4" d="M8 2432h590.887v280H8z" class="cluster" data-look="classic"/><path id="subGraph3" d="M127.887 1486h330v896h-330z" class="cluster" data-look="classic"/><path id="subGraph2" d="M29.973 924H556.36v512H29.973z" class="cluster" data-look="classic"/><path id="subGraph1" d="M142.871 442h300.031v432H142.871z" class="cluster" data-look="classic"/><path id="subGraph0" d="M127.887 8h330v384h-330z" class="cluster" data-look="classic"/></g><g class="edgePaths"><path id="L_MainnetNode_ExportCmd_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M292.887 111v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_MainnetNode_ExportCmd_0" data-points="W3sieCI6MjkyLjg4NjcxODc1LCJ5IjoxMTF9LHsieCI6MjkyLjg4NjcxODc1LCJ5IjoxMzZ9LHsieCI6MjkyLjg4NjcxODc1LCJ5IjoxNjF9XQ=="/><path id="L_ExportCmd_StateExport_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M292.887 239v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_ExportCmd_StateExport_0" data-points="W3sieCI6MjkyLjg4NjcxODc1LCJ5IjoyMzl9LHsieCI6MjkyLjg4NjcxODc1LCJ5IjoyNjR9LHsieCI6MjkyLjg4NjcxODc1LCJ5IjoyODl9XQ=="/><path id="L_StateExport_TestnetifyScript_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M292.887 367v96" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_StateExport_TestnetifyScript_0" data-points="W3sieCI6MjkyLjg4NjcxODc1LCJ5IjozNjd9LHsieCI6MjkyLjg4NjcxODc1LCJ5IjozOTJ9LHsieCI6MjkyLjg4NjcxODc1LCJ5Ijo0MTd9LHsieCI6MjkyLjg4NjcxODc1LCJ5Ijo0NDJ9LHsieCI6MjkyLjg4NjcxODc1LCJ5Ijo0Njd9XQ=="/><path id="L_TestnetifyScript_ConfigUpdates_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M292.887 521v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_TestnetifyScript_ConfigUpdates_0" data-points="W3sieCI6MjkyLjg4NjcxODc1LCJ5Ijo1MjF9LHsieCI6MjkyLjg4NjcxODc1LCJ5Ijo1NDZ9LHsieCI6MjkyLjg4NjcxODc1LCJ5Ijo1NzF9XQ=="/><path id="L_ConfigUpdates_TestnetGenesis_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M292.887 721v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_ConfigUpdates_TestnetGenesis_0" data-points="W3sieCI6MjkyLjg4NjcxODc1LCJ5Ijo3MjF9LHsieCI6MjkyLjg4NjcxODc1LCJ5Ijo3NDZ9LHsieCI6MjkyLjg4NjcxODc1LCJ5Ijo3NzF9XQ=="/><path id="L_TestnetGenesis_DockerBuild_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M292.887 849v96" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_TestnetGenesis_DockerBuild_0" data-points="W3sieCI6MjkyLjg4NjcxODc1LCJ5Ijo4NDl9LHsieCI6MjkyLjg4NjcxODc1LCJ5Ijo4NzR9LHsieCI6MjkyLjg4NjcxODc1LCJ5Ijo4OTl9LHsieCI6MjkyLjg4NjcxODc1LCJ5Ijo5MjR9LHsieCI6MjkyLjg4NjcxODc1LCJ5Ijo5NDl9XQ=="/><path id="L_DockerBuild_StartNodes_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M292.887 1027v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_DockerBuild_StartNodes_0" data-points="W3sieCI6MjkyLjg4NjcxODc1LCJ5IjoxMDI3fSx7IngiOjI5Mi44ODY3MTg3NSwieSI6MTA1Mn0seyJ4IjoyOTIuODg2NzE4NzUsInkiOjEwNzd9XQ=="/><path id="L_StartNodes_Stride1_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="m221.511 1155-7.625 4.167c-7.626 4.166-22.877 12.5-30.503 20.166-7.625 7.667-7.625 14.667-7.625 18.167v3.5" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_StartNodes_Stride1_0" data-points="W3sieCI6MjIxLjUxMTI5MTUwMzkwNjI1LCJ5IjoxMTU1fSx7IngiOjE3NS43NTc4MTI1LCJ5IjoxMTgwfSx7IngiOjE3NS43NTc4MTI1LCJ5IjoxMjA1fV0="/><path id="L_StartNodes_Stride2_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="m364.262 1155 7.626 4.167c7.625 4.166 22.876 12.5 30.502 20.166s7.626 14.667 7.626 18.167v3.5" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_StartNodes_Stride2_0" data-points="W3sieCI6MzY0LjI2MjE0NTk5NjA5Mzc1LCJ5IjoxMTU1fSx7IngiOjQxMC4wMTU2MjUsInkiOjExODB9LHsieCI6NDEwLjAxNTYyNSwieSI6MTIwNX1d"/><path id="L_Stride1_PeerNodes_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M175.758 1283v4.167c0 4.166 0 12.5 7.04 20.513 7.041 8.014 21.122 15.708 28.163 19.555l7.04 3.847" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Stride1_PeerNodes_0" data-points="W3sieCI6MTc1Ljc1NzgxMjUsInkiOjEyODN9LHsieCI6MTc1Ljc1NzgxMjUsInkiOjEzMDh9LHsieCI6MjIxLjUxMTI5MTUwMzkwNjI1LCJ5IjoxMzMzfV0="/><path id="L_Stride2_PeerNodes_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M410.016 1283v4.167c0 4.166 0 12.5-7.041 20.513-7.04 8.014-21.122 15.708-28.162 19.555l-7.041 3.847" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Stride2_PeerNodes_0" data-points="W3sieCI6NDEwLjAxNTYyNSwieSI6MTI4M30seyJ4Ijo0MTAuMDE1NjI1LCJ5IjoxMzA4fSx7IngiOjM2NC4yNjIxNDU5OTYwOTM3NSwieSI6MTMzM31d"/><path id="L_PeerNodes_BeforeExport_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M292.887 1411v96" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_PeerNodes_BeforeExport_0" data-points="W3sieCI6MjkyLjg4NjcxODc1LCJ5IjoxNDExfSx7IngiOjI5Mi44ODY3MTg3NSwieSI6MTQzNn0seyJ4IjoyOTIuODg2NzE4NzUsInkiOjE0NjF9LHsieCI6MjkyLjg4NjcxODc1LCJ5IjoxNDg2fSx7IngiOjI5Mi44ODY3MTg3NSwieSI6MTUxMX1d"/><path id="L_BeforeExport_SubmitUpgrade_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M292.887 1589v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_BeforeExport_SubmitUpgrade_0" data-points="W3sieCI6MjkyLjg4NjcxODc1LCJ5IjoxNTg5fSx7IngiOjI5Mi44ODY3MTg3NSwieSI6MTYxNH0seyJ4IjoyOTIuODg2NzE4NzUsInkiOjE2Mzl9XQ=="/><path id="L_SubmitUpgrade_UpgradeHeight_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M292.887 1717v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_SubmitUpgrade_UpgradeHeight_0" data-points="W3sieCI6MjkyLjg4NjcxODc1LCJ5IjoxNzE3fSx7IngiOjI5Mi44ODY3MTg3NSwieSI6MTc0Mn0seyJ4IjoyOTIuODg2NzE4NzUsInkiOjE3Njd9XQ=="/><path id="L_UpgradeHeight_NodeCrash_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M292.887 1821v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_UpgradeHeight_NodeCrash_0" data-points="W3sieCI6MjkyLjg4NjcxODc1LCJ5IjoxODIxfSx7IngiOjI5Mi44ODY3MTg3NSwieSI6MTg0Nn0seyJ4IjoyOTIuODg2NzE4NzUsInkiOjE4NzF9XQ=="/><path id="L_NodeCrash_RebuildBinary_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M292.887 1949v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_NodeCrash_RebuildBinary_0" data-points="W3sieCI6MjkyLjg4NjcxODc1LCJ5IjoxOTQ5fSx7IngiOjI5Mi44ODY3MTg3NSwieSI6MTk3NH0seyJ4IjoyOTIuODg2NzE4NzUsInkiOjE5OTl9XQ=="/><path id="L_RebuildBinary_RestartNodes_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M292.887 2101v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_RebuildBinary_RestartNodes_0" data-points="W3sieCI6MjkyLjg4NjcxODc1LCJ5IjoyMTAxfSx7IngiOjI5Mi44ODY3MTg3NSwieSI6MjEyNn0seyJ4IjoyOTIuODg2NzE4NzUsInkiOjIxNTF9XQ=="/><path id="L_RestartNodes_AfterExport_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M292.887 2229v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_RestartNodes_AfterExport_0" data-points="W3sieCI6MjkyLjg4NjcxODc1LCJ5IjoyMjI5fSx7IngiOjI5Mi44ODY3MTg3NSwieSI6MjI1NH0seyJ4IjoyOTIuODg2NzE4NzUsInkiOjIyNzl9XQ=="/><path id="L_AfterExport_CompareScript_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="M292.887 2357v96" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_AfterExport_CompareScript_0" data-points="W3sieCI6MjkyLjg4NjcxODc1LCJ5IjoyMzU3fSx7IngiOjI5Mi44ODY3MTg3NSwieSI6MjM4Mn0seyJ4IjoyOTIuODg2NzE4NzUsInkiOjI0MDd9LHsieCI6MjkyLjg4NjcxODc1LCJ5IjoyNDMyfSx7IngiOjI5Mi44ODY3MTg3NSwieSI6MjQ1N31d"/><path id="L_CompareScript_ExpectedDiffs_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="m223.369 2511-10.728 4.167c-10.729 4.166-32.185 12.5-42.913 20.166S159 2550 159 2553.5v3.5" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_CompareScript_ExpectedDiffs_0" data-points="W3sieCI6MjIzLjM2ODYxNDc4MzY1Mzg0LCJ5IjoyNTExfSx7IngiOjE1OSwieSI6MjUzNn0seyJ4IjoxNTksInkiOjI1NjF9XQ=="/><path id="L_CompareScript_UnexpectedDiffs_0" marker-end="url(#mermaid-ac6p7r3b81s_flowchart-v2-pointEnd)" d="m362.405 2511 10.728 4.167c10.728 4.166 32.184 12.5 42.912 22.166s10.728 20.667 10.728 26.167v5.5" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_CompareScript_UnexpectedDiffs_0" data-points="W3sieCI6MzYyLjQwNDgyMjcxNjM0NjIsInkiOjI1MTF9LHsieCI6NDI2Ljc3MzQzNzUsInkiOjI1MzZ9LHsieCI6NDI2Ljc3MzQzNzUsInkiOjI1NzN9XQ=="/></g><g class="nodes"><g id="flowchart-MainnetNode-0" class="node default"><path d="M212.168 33h161.438v78H212.168z" class="basic label-container"/><rect class="label" transform="translate(242.168 48)"/></g><g id="flowchart-ExportCmd-1" class="node default"><path d="M162.887 161h260v78h-260z" class="basic label-container"/><rect class="label" transform="translate(192.887 176)"/></g><g id="flowchart-StateExport-2" class="node default"><path d="M170.403 289h244.969v78h-244.97z" class="basic label-container"/><rect class="label" transform="translate(200.402 304)"/></g><g id="flowchart-TestnetifyScript-3" class="node default"><path d="M218.223 467H367.55v54H218.223z" class="basic label-container"/><rect class="label" transform="translate(248.223 482)"/></g><g id="flowchart-ConfigUpdates-4" class="node default"><path d="M177.87 571h230.032v150H177.87z" class="basic label-container"/><rect class="label" transform="translate(207.871 586)"/></g><g id="flowchart-TestnetGenesis-5" class="node default"><path d="M186.489 771h212.797v78H186.489z" class="basic label-container"/><rect class="label" transform="translate(216.488 786)"/></g><g id="flowchart-DockerBuild-6" class="node default"><path d="M162.887 949h260v78h-260z" class="basic label-container"/><rect class="label" transform="translate(192.887 964)"/></g><g id="flowchart-StartNodes-7" class="node default"><path d="M162.887 1077h260v78h-260z" class="basic label-container"/><rect class="label" transform="translate(192.887 1092)"/></g><g id="flowchart-Stride1-8" class="node default"><path d="M84.188 1205h183.14v78H84.189z" class="basic label-container"/><rect class="label" transform="translate(114.188 1220)"/></g><g id="flowchart-Stride2-9" class="node default"><path d="M317.328 1205h185.375v78H317.328z" class="basic label-container"/><rect class="label" transform="translate(347.328 1220)"/></g><g id="flowchart-PeerNodes-10" class="node default"><path d="M162.887 1333h260v78h-260z" class="basic label-container"/><rect class="label" transform="translate(192.887 1348)"/></g><g id="flowchart-BeforeExport-11" class="node default"><path d="M162.887 1511h260v78h-260z" class="basic label-container"/><rect class="label" transform="translate(192.887 1526)"/></g><g id="flowchart-SubmitUpgrade-12" class="node default"><path d="M162.887 1639h260v78h-260z" class="basic label-container"/><rect class="label" transform="translate(192.887 1654)"/></g><g id="flowchart-UpgradeHeight-13" class="node default"><path d="M175.012 1767h235.75v54h-235.75z" class="basic label-container"/><rect class="label" transform="translate(205.012 1782)"/></g><g id="flowchart-NodeCrash-14" class="node default"><path d="M162.887 1871h260v78h-260z" class="basic label-container"/><rect class="label" transform="translate(192.887 1886)"/></g><g id="flowchart-RebuildBinary-15" class="node default"><path d="M162.887 1999h260v102h-260z" class="basic label-container"/><rect class="label" transform="translate(192.887 2014)"/></g><g id="flowchart-RestartNodes-16" class="node default"><path d="M162.887 2151h260v78h-260z" class="basic label-container"/><rect class="label" transform="translate(192.887 2166)"/></g><g id="flowchart-AfterExport-17" class="node default"><path d="M162.887 2279h260v78h-260z" class="basic label-container"/><rect class="label" transform="translate(192.887 2294)"/></g><g id="flowchart-CompareScript-18" class="node default"><path d="M148.66 2457h288.453v54H148.66z" class="basic label-container"/><rect class="label" transform="translate(178.66 2472)"/></g><g id="flowchart-ExpectedDiffs-19" class="node default"><path d="M71.227 2561h175.547v126H71.227z" class="basic label-container"/><rect class="label" transform="translate(101.227 2576)"/></g><g id="flowchart-UnexpectedDiffs-20" class="node default"><path d="M296.773 2573h260v102h-260z" class="basic label-container"/><rect class="label" transform="translate(326.773 2588)"/></g></g></g></svg>
 </div>
 
-**Sources**: [testutil/localstride/README.md176-320](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/README.md#L176-L320) [testutil/localstride/state-export/scripts/start.sh1-85](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/start.sh#L1-L85)
+**Sources**: [testutil/localstride/README.md176-320](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/README.md#L176-L320) [testutil/localstride/state-export/scripts/start.sh1-85](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/start.sh#L1-L85)
 
 ---
 
@@ -54,14 +54,14 @@ testutil/localstride/state-export/
 
 | Component | File | Purpose |
 | --- | --- | --- |
-| Docker Compose | [docker-compose.yml1-39](https://github.com/moonyandfriends/stride/blob/fec6f9e4/docker-compose.yml#L1-L39) | Defines two stride validators (stride1, stride2) with persistent volumes |
-| Start Script | [start.sh1-85](https://github.com/moonyandfriends/stride/blob/fec6f9e4/start.sh#L1-L85) | Initializes node, runs testnetify, configures settings, starts validator |
-| Testnetify | [testnetify.py1-387](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testnetify.py#L1-L387) | Transforms mainnet state to testnet format with validator/account replacement |
-| Upgrade Script | [submit\_upgrade.sh1-69](https://github.com/moonyandfriends/stride/blob/fec6f9e4/submit_upgrade.sh#L1-L69) | Submits software upgrade proposal and votes |
-| Peer Script | [update\_peers.sh1-28](https://github.com/moonyandfriends/stride/blob/fec6f9e4/update_peers.sh#L1-L28) | Configures persistent peers between stride1 and stride2 |
-| Comparison Script | [compare\_before\_after\_state.py1-108](https://github.com/moonyandfriends/stride/blob/fec6f9e4/compare_before_after_state.py#L1-L108) | Recursively diffs state exports to identify changes |
+| Docker Compose | [docker-compose.yml1-39](https://github.com/Stride-Labs/stride/blob/fec6f9e4/docker-compose.yml#L1-L39) | Defines two stride validators (stride1, stride2) with persistent volumes |
+| Start Script | [start.sh1-85](https://github.com/Stride-Labs/stride/blob/fec6f9e4/start.sh#L1-L85) | Initializes node, runs testnetify, configures settings, starts validator |
+| Testnetify | [testnetify.py1-387](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testnetify.py#L1-L387) | Transforms mainnet state to testnet format with validator/account replacement |
+| Upgrade Script | [submit\_upgrade.sh1-69](https://github.com/Stride-Labs/stride/blob/fec6f9e4/submit_upgrade.sh#L1-L69) | Submits software upgrade proposal and votes |
+| Peer Script | [update\_peers.sh1-28](https://github.com/Stride-Labs/stride/blob/fec6f9e4/update_peers.sh#L1-L28) | Configures persistent peers between stride1 and stride2 |
+| Comparison Script | [compare\_before\_after\_state.py1-108](https://github.com/Stride-Labs/stride/blob/fec6f9e4/compare_before_after_state.py#L1-L108) | Recursively diffs state exports to identify changes |
 
-**Sources**: [testutil/localstride/state-export/docker-compose.yml1-39](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/docker-compose.yml#L1-L39) [testutil/localstride/state-export/scripts/start.sh1-85](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/start.sh#L1-L85) [testutil/localstride/state-export/scripts/testnetify.py1-387](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L1-L387)
+**Sources**: [testutil/localstride/state-export/docker-compose.yml1-39](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/docker-compose.yml#L1-L39) [testutil/localstride/state-export/scripts/start.sh1-85](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/start.sh#L1-L85) [testutil/localstride/state-export/scripts/testnetify.py1-387](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L1-L387)
 
 ---
 
@@ -88,7 +88,7 @@ The script replaces the mainnet validator "Mendel" with a local test validator, 
 - Voting power increase by `POWER_INCREASE = 1000000000` to ensure majority control
 - Delegator shares and tokens increase by `TOKEN_INCREASE = 1000000000000000`
 
-**Sources**: [testutil/localstride/state-export/scripts/testnetify.py56-71](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L56-L71) [testutil/localstride/state-export/scripts/testnetify.py213-276](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L213-L276)
+**Sources**: [testutil/localstride/state-export/scripts/testnetify.py56-71](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L56-L71) [testutil/localstride/state-export/scripts/testnetify.py213-276](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L213-L276)
 
 **2. Account Replacement**
 
@@ -98,7 +98,7 @@ Replaces the associated mainnet account with the test validator account:
 - Balance increase by `TOKEN_INCREASE` to ensure sufficient funds for testing
 - Delegation shares update to match increased validator tokens
 
-**Sources**: [testutil/localstride/state-export/scripts/testnetify.py73-77](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L73-L77) [testutil/localstride/state-export/scripts/testnetify.py281-289](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L281-L289)
+**Sources**: [testutil/localstride/state-export/scripts/testnetify.py73-77](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L73-L77) [testutil/localstride/state-export/scripts/testnetify.py281-289](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L281-L289)
 
 **3. Token Pool Balancing**
 
@@ -108,7 +108,7 @@ Recalculates bonded and not-bonded token pools to maintain supply invariants:
 - Sums unbonding/unbonded validators plus unbonding delegations for `not_bonded_tokens_pool`
 - Adjusts total supply to account for test account increase plus pool adjustments
 
-**Sources**: [testutil/localstride/state-export/scripts/testnetify.py291-357](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L291-L357)
+**Sources**: [testutil/localstride/state-export/scripts/testnetify.py291-357](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L291-L357)
 
 **4. Governance Parameters**
 
@@ -116,7 +116,7 @@ Reduces voting period for faster testing:
 
 - `voting_period`: Default (typically 3-14 days) → `180s` (3 minutes)
 
-**Sources**: [testutil/localstride/state-export/scripts/testnetify.py154-160](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L154-L160)
+**Sources**: [testutil/localstride/state-export/scripts/testnetify.py154-160](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L154-L160)
 
 **5. Epoch Duration Configuration**
 
@@ -126,7 +126,7 @@ Maintains mainnet-like epoch durations:
 - `stride_epoch`: `21600s` (6 hours)
 - Resets `current_epoch_start_time` to current timestamp
 
-**Sources**: [testutil/localstride/state-export/scripts/testnetify.py163-174](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L163-L174) [testutil/localstride/state-export/scripts/testnetify.py29-33](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L29-L33)
+**Sources**: [testutil/localstride/state-export/scripts/testnetify.py163-174](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L163-L174) [testutil/localstride/state-export/scripts/testnetify.py29-33](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L29-L33)
 
 **6. ICS Consumer Configuration**
 
@@ -136,7 +136,7 @@ Sets up Interchain Security consumer chain parameters:
 - Sets `provider_fee_pool_addr_str` to test account
 - Enables consumer chain with `enabled: true`
 
-**Sources**: [testutil/localstride/state-export/scripts/testnetify.py358-376](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L358-L376)
+**Sources**: [testutil/localstride/state-export/scripts/testnetify.py358-376](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L358-L376)
 
 ---
 
@@ -185,7 +185,7 @@ make localnet-state-export-build
 make localnet-state-export-start
 ```
 
-**Sources**: [Makefile231-254](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L231-L254) [testutil/localstride/README.md262-320](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/README.md#L262-L320)
+**Sources**: [Makefile231-254](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L231-L254) [testutil/localstride/README.md262-320](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/README.md#L262-L320)
 
 ---
 
@@ -225,7 +225,7 @@ Both containers:
 - Have persistent volumes mapped to host directories
 - Run `sudo /bin/bash /home/stride/start.sh` on startup
 
-**Sources**: [testutil/localstride/state-export/docker-compose.yml1-39](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/docker-compose.yml#L1-L39)
+**Sources**: [testutil/localstride/state-export/docker-compose.yml1-39](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/docker-compose.yml#L1-L39)
 
 ---
 
@@ -255,7 +255,7 @@ This ensures deterministic addresses across runs:
 - Validator operator: `stridevaloper1wal8dgs7whmykpdaz0chan2f54ynythkp6upwa`
 - Account address: `stride1wal8dgs7whmykpdaz0chan2f54ynythkz0cazc`
 
-**Sources**: [testutil/localstride/state-export/scripts/start.sh1-85](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/start.sh#L1-L85) [testutil/localstride/state-export/scripts/start.sh8-10](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/start.sh#L8-L10)
+**Sources**: [testutil/localstride/state-export/scripts/start.sh1-85](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/start.sh#L1-L85) [testutil/localstride/state-export/scripts/start.sh8-10](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/start.sh#L8-L10)
 
 ---
 
@@ -286,7 +286,7 @@ strided tx gov submit-legacy-proposal software-upgrade $upgrade_name \
 6. **Vote**: `strided tx gov vote $proposal_id yes --from val -y`
 7. **Poll Status**: Loop until status changes from `PROPOSAL_STATUS_VOTING_PERIOD` to `PROPOSAL_STATUS_PASSED`
 
-**Sources**: [testutil/localstride/state-export/scripts/submit\_upgrade.sh1-69](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/submit_upgrade.sh#L1-L69)
+**Sources**: [testutil/localstride/state-export/scripts/submit\_upgrade.sh1-69](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/submit_upgrade.sh#L1-L69)
 
 ### Upgrade Handler Testing Pattern
 
@@ -302,7 +302,7 @@ Each setup function:
 2. Returns a callback function that validates expected changes
 3. Stores callback for execution after upgrade
 
-**Sources**: [app/upgrades/v25/upgrades\_test.go47-64](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades_test.go#L47-L64) [app/upgrades/v24/upgrades\_test.go34-91](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v24/upgrades_test.go#L34-L91)
+**Sources**: [app/upgrades/v25/upgrades\_test.go47-64](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades_test.go#L47-L64) [app/upgrades/v24/upgrades\_test.go34-91](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v24/upgrades_test.go#L34-L91)
 
 ---
 
@@ -345,7 +345,7 @@ EXPECTED_DIFFS = [
 
 Any path not in this list that differs between exports requires manual investigation.
 
-**Sources**: [testutil/localstride/state-export/scripts/compare\_before\_after\_state.py14-33](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/compare_before_after_state.py#L14-L33) [testutil/localstride/state-export/scripts/compare\_before\_after\_state.py36-50](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/compare_before_after_state.py#L36-L50)
+**Sources**: [testutil/localstride/state-export/scripts/compare\_before\_after\_state.py14-33](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/compare_before_after_state.py#L14-L33) [testutil/localstride/state-export/scripts/compare\_before\_after\_state.py36-50](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/compare_before_after_state.py#L36-L50)
 
 ### Running State Comparison
 
@@ -368,7 +368,7 @@ vim testutil/localstride/state-export/scripts/compare_before_after_state.py
 python3 testutil/localstride/state-export/scripts/compare_before_after_state.py
 ```
 
-**Sources**: [testutil/localstride/README.md263-320](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/README.md#L263-L320)
+**Sources**: [testutil/localstride/README.md263-320](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/README.md#L263-L320)
 
 ---
 
@@ -506,7 +506,7 @@ Check current epoch status before export:
 strided q epochs epoch-infos
 ```
 
-**Sources**: [testutil/localstride/README.md176-320](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/README.md#L176-L320) [testutil/localstride/state-export/scripts/testnetify.py29-33](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L29-L33)
+**Sources**: [testutil/localstride/README.md176-320](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/README.md#L176-L320) [testutil/localstride/state-export/scripts/testnetify.py29-33](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L29-L33)
 
 ---
 
@@ -545,7 +545,7 @@ docker exec state-export-stride1-1 strided q slashing signing-infos
 docker exec state-export-stride1-1 strided tendermint show-node-id
 ```
 
-**Sources**: [testutil/localstride/README.md170-175](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/README.md#L170-L175) [testutil/localstride/state-export/docker-compose.yml1-39](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/docker-compose.yml#L1-L39)
+**Sources**: [testutil/localstride/README.md170-175](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/README.md#L170-L175) [testutil/localstride/state-export/docker-compose.yml1-39](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/docker-compose.yml#L1-L39)
 
 ---
 
@@ -570,7 +570,7 @@ State-export testing complements other testing methodologies:
 - **DockerNet**: Testing IBC transfers, liquid staking flows, ICA callbacks across multiple chains (see [DockerNet Integration Tests](/6-3-dockernet-integration-tests))
 - **Unit Tests**: Testing individual functions, edge cases, error handling in isolation
 
-**Sources**: [testutil/localstride/README.md75-175](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/README.md#L75-L175) [dockernet/upgrades/README.md1-57](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/upgrades/README.md#L1-L57)
+**Sources**: [testutil/localstride/README.md75-175](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/README.md#L75-L175) [dockernet/upgrades/README.md1-57](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/upgrades/README.md#L1-L57)
 
 ---
 
@@ -580,19 +580,19 @@ State-export testing complements other testing methodologies:
 
 | Path | Purpose |
 | --- | --- |
-| [testutil/localstride/state-export/](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/) | State-export testing infrastructure |
-| [testutil/localstride/state-export/scripts/testnetify.py1-387](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L1-L387) | State transformation script |
-| [testutil/localstride/state-export/scripts/compare\_before\_after\_state.py1-108](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/compare_before_after_state.py#L1-L108) | State diff validation |
-| [app/upgrades/v25/upgrades.go1-183](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L1-L183) | Example upgrade handler (v25) |
-| [app/upgrades/v25/upgrades\_test.go1-231](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades_test.go#L1-L231) | Example upgrade tests |
-| [Makefile231-254](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L231-L254) | Make targets for state-export operations |
+| [testutil/localstride/state-export/](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/) | State-export testing infrastructure |
+| [testutil/localstride/state-export/scripts/testnetify.py1-387](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L1-L387) | State transformation script |
+| [testutil/localstride/state-export/scripts/compare\_before\_after\_state.py1-108](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/compare_before_after_state.py#L1-L108) | State diff validation |
+| [app/upgrades/v25/upgrades.go1-183](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L1-L183) | Example upgrade handler (v25) |
+| [app/upgrades/v25/upgrades\_test.go1-231](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades_test.go#L1-L231) | Example upgrade tests |
+| [Makefile231-254](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L231-L254) | Make targets for state-export operations |
 
 ### Upgrade Handler Examples
 
 Recent upgrades demonstrating different migration patterns:
 
-- **v25**: Staketia migration, validator addition, community pool transfer, redemption rate bounds updates ([app/upgrades/v25/upgrades.go49-89](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L49-L89))
-- **v24**: Host zone migration, deposit record migration, epoch unbonding record migration ([app/upgrades/v24/upgrades.go30-51](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v24/upgrades.go#L30-L51))
-- **v5**: Store migrations for multiple modules, query cleanup ([app/upgrades/v5/upgrades.go44-111](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v5/upgrades.go#L44-L111))
+- **v25**: Staketia migration, validator addition, community pool transfer, redemption rate bounds updates ([app/upgrades/v25/upgrades.go49-89](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L49-L89))
+- **v24**: Host zone migration, deposit record migration, epoch unbonding record migration ([app/upgrades/v24/upgrades.go30-51](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v24/upgrades.go#L30-L51))
+- **v5**: Store migrations for multiple modules, query cleanup ([app/upgrades/v5/upgrades.go44-111](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v5/upgrades.go#L44-L111))
 
-**Sources**: [CHANGELOG.md45-183](https://github.com/moonyandfriends/stride/blob/fec6f9e4/CHANGELOG.md#L45-L183) [app/upgrades/v25/upgrades.go1-183](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L1-L183) [app/upgrades/v24/upgrades.go1-157](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v24/upgrades.go#L1-L157)
+**Sources**: [CHANGELOG.md45-183](https://github.com/Stride-Labs/stride/blob/fec6f9e4/CHANGELOG.md#L45-L183) [app/upgrades/v25/upgrades.go1-183](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L1-L183) [app/upgrades/v24/upgrades.go1-157](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v24/upgrades.go#L1-L157)

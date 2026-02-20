@@ -14,7 +14,7 @@ The Stride build system is centered around a comprehensive Makefile that orchest
 
 **Diagram: Build System Architecture**
 
-Sources: [Makefile1-298](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L1-L298) [.gitmodules1-45](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.gitmodules#L1-L45)
+Sources: [Makefile1-298](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L1-L298) [.gitmodules1-45](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.gitmodules#L1-L45)
 
 ## Build Configuration
 
@@ -33,17 +33,17 @@ The build system supports conditional compilation features through build tags. T
 
 The ledger support detection logic handles platform-specific requirements:
 
-[Makefile18-41](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L18-L41)
+[Makefile18-41](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L18-L41)
 
 Build tags are assembled and passed to the Go compiler:
 
-[Makefile43-49](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L43-L49)
+[Makefile43-49](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L43-L49)
 
 ### Linker Flags
 
 Version information is embedded into the binary through linker flags. This allows the `strided version` command to report accurate build metadata.
 
-[Makefile52-64](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L52-L64)
+[Makefile52-64](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L52-L64)
 
 The linker flags set the following variables in the compiled binary:
 
@@ -53,7 +53,7 @@ The linker flags set the following variables in the compiled binary:
 - `github.com/cosmos/cosmos-sdk/version.Commit`: Full git commit hash
 - `github.com/cosmos/cosmos-sdk/version.BuildTags`: Comma-separated build tags
 
-Sources: [Makefile17-64](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L17-L64)
+Sources: [Makefile17-64](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L17-L64)
 
 ## Primary Build Targets
 
@@ -74,17 +74,17 @@ Sources: [Makefile17-64](https://github.com/moonyandfriends/stride/blob/fec6f9e4
 
 The core build target:
 
-[Makefile72-75](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L72-L75)
+[Makefile72-75](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L72-L75)
 
 Cross-compilation for Linux:
 
-[Makefile77-78](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L77-L78)
+[Makefile77-78](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L77-L78)
 
 Installation to system path:
 
-[Makefile80-81](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L80-L81)
+[Makefile80-81](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L80-L81)
 
-Sources: [Makefile66-84](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L66-L84)
+Sources: [Makefile66-84](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L66-L84)
 
 ## Protobuf Generation
 
@@ -98,19 +98,19 @@ Stride uses Protocol Buffers for serialization and API definitions. The protobuf
 
 The main protobuf generation target orchestrates all steps:
 
-[Makefile184-189](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L184-L189)
+[Makefile184-189](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L184-L189)
 
 The `proto-gen` target uses a Docker container to ensure consistent tooling:
 
-[Makefile186-189](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L186-L189)
+[Makefile186-189](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L186-L189)
 
 Additional protobuf targets:
 
-[Makefile191-205](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L191-L205)
+[Makefile191-205](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L191-L205)
 
 The actual generation is handled by `scripts/protocgen.sh`, which is executed inside the container. This approach ensures all developers use the same protoc compiler version and plugin versions.
 
-Sources: [Makefile180-205](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L180-L205)
+Sources: [Makefile180-205](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L180-L205)
 
 ## Docker Build System
 
@@ -128,11 +128,11 @@ DockerNet is a comprehensive multi-chain testing environment that builds and orc
 
 External chain dependencies are managed as git submodules:
 
-[.gitmodules1-45](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.gitmodules#L1-L45)
+[.gitmodules1-45](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.gitmodules#L1-L45)
 
 To sync and update all submodules:
 
-[Makefile119-121](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L119-L121)
+[Makefile119-121](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L119-L121)
 
 #### Docker Build Targets
 
@@ -144,7 +144,7 @@ To sync and update all submodules:
 | `stop-docker` | `make stop-docker` | Stop DockerNet containers |
 | `clean-docker` | `make clean-docker` | Remove containers, images, and state |
 
-[Makefile123-140](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L123-L140)
+[Makefile123-140](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L123-L140)
 
 The build process is handled by `dockernet/build.sh`, which:
 
@@ -156,7 +156,7 @@ The build process is handled by `dockernet/build.sh`, which:
 
 The Osmosis Dockerfile demonstrates a typical host chain build process:
 
-[dockernet/dockerfiles/Dockerfile.osmo1-34](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/dockerfiles/Dockerfile.osmo#L1-L34)
+[dockernet/dockerfiles/Dockerfile.osmo1-34](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/dockerfiles/Dockerfile.osmo#L1-L34)
 
 Key features:
 
@@ -166,7 +166,7 @@ Key features:
 - Static linking for portable binaries (`LINK_STATICALLY=true`)
 - Creates non-root user for running the daemon
 
-Sources: [Makefile119-140](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L119-L140) [.gitmodules1-45](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.gitmodules#L1-L45) [dockernet/dockerfiles/Dockerfile.osmo1-34](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/dockerfiles/Dockerfile.osmo#L1-L34) [dockernet/dockerfiles/Dockerfile.relayer1-26](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/dockerfiles/Dockerfile.relayer#L1-L26) [dockernet/dockerfiles/Dockerfile.juno1-31](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/dockerfiles/Dockerfile.juno#L1-L31) [dockernet/dockerfiles/Dockerfile.stars1-35](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/dockerfiles/Dockerfile.stars#L1-L35)
+Sources: [Makefile119-140](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L119-L140) [.gitmodules1-45](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.gitmodules#L1-L45) [dockernet/dockerfiles/Dockerfile.osmo1-34](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/dockerfiles/Dockerfile.osmo#L1-L34) [dockernet/dockerfiles/Dockerfile.relayer1-26](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/dockerfiles/Dockerfile.relayer#L1-L26) [dockernet/dockerfiles/Dockerfile.juno1-31](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/dockerfiles/Dockerfile.juno#L1-L31) [dockernet/dockerfiles/Dockerfile.stars1-35](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/dockerfiles/Dockerfile.stars#L1-L35)
 
 ## Testing Environment Builds
 
@@ -182,13 +182,13 @@ LocalStride provides a simple two-node testnet for basic development and testing
 
 Key targets:
 
-[Makefile211-229](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L211-L229)
+[Makefile211-229](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L211-L229)
 
 The Docker Compose configuration defines two Stride nodes:
 
-[testutil/localstride/state-export/docker-compose.yml1-39](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/docker-compose.yml#L1-L39)
+[testutil/localstride/state-export/docker-compose.yml1-39](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/docker-compose.yml#L1-L39)
 
-Sources: [Makefile210-229](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L210-L229) [testutil/localstride/README.md1-74](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/README.md#L1-L74)
+Sources: [Makefile210-229](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L210-L229) [testutil/localstride/README.md1-74](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/README.md#L1-L74)
 
 ### LocalStride State-Export Environment
 
@@ -202,13 +202,13 @@ The state-export variant allows testing with mainnet state, critical for validat
 
 Build targets for state-export mode:
 
-[Makefile231-254](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L231-L254)
+[Makefile231-254](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L231-L254)
 
 #### State Transformation with testnetify.py
 
 The `testnetify.py` script transforms mainnet state export into a testnet-compatible genesis file:
 
-[testutil/localstride/state-export/scripts/testnetify.py1-387](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L1-L387)
+[testutil/localstride/state-export/scripts/testnetify.py1-387](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L1-L387)
 
 Key transformations performed:
 
@@ -223,13 +223,13 @@ Key transformations performed:
 
 The script uses these constants for token adjustments:
 
-[testutil/localstride/state-export/scripts/testnetify.py24-33](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L24-L33)
+[testutil/localstride/state-export/scripts/testnetify.py24-33](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L24-L33)
 
 #### Startup Script
 
 The `start.sh` script handles first-time initialization and subsequent starts:
 
-[testutil/localstride/state-export/scripts/start.sh1-85](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/start.sh#L1-L85)
+[testutil/localstride/state-export/scripts/start.sh1-85](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/start.sh#L1-L85)
 
 The script performs these steps on first run:
 
@@ -243,7 +243,7 @@ The script performs these steps on first run:
 
 On subsequent starts, it simply launches the node with the configured genesis.
 
-Sources: [Makefile231-254](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L231-L254) [testutil/localstride/state-export/scripts/testnetify.py1-387](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L1-L387) [testutil/localstride/state-export/scripts/start.sh1-85](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/start.sh#L1-L85) [testutil/localstride/README.md75-175](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/README.md#L75-L175)
+Sources: [Makefile231-254](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L231-L254) [testutil/localstride/state-export/scripts/testnetify.py1-387](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/testnetify.py#L1-L387) [testutil/localstride/state-export/scripts/start.sh1-85](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/start.sh#L1-L85) [testutil/localstride/README.md75-175](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/README.md#L75-L175)
 
 ## Upgrade Testing Support
 
@@ -259,17 +259,17 @@ The build system includes special targets for testing blockchain upgrades in bot
 
 Targets for upgrade testing:
 
-[Makefile142-160](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L142-L160)
+[Makefile142-160](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L142-L160)
 
 ### LocalStride Upgrade Targets
 
 For LocalStride state-export environments, upgrades are tested with mainnet state:
 
-[Makefile248-249](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L248-L249)
+[Makefile248-249](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L248-L249)
 
 The upgrade submission script creates and votes on a software upgrade proposal:
 
-[testutil/localstride/state-export/scripts/submit\_upgrade.sh1-69](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/submit_upgrade.sh#L1-L69)
+[testutil/localstride/state-export/scripts/submit\_upgrade.sh1-69](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/submit_upgrade.sh#L1-L69)
 
 The script:
 
@@ -280,7 +280,7 @@ The script:
 5. Votes "yes" from the validator account
 6. Polls proposal status until it passes or fails
 
-Sources: [Makefile142-160](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L142-L160) [testutil/localstride/state-export/scripts/submit\_upgrade.sh1-69](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/submit_upgrade.sh#L1-L69)
+Sources: [Makefile142-160](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L142-L160) [testutil/localstride/state-export/scripts/submit\_upgrade.sh1-69](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/submit_upgrade.sh#L1-L69)
 
 ## State Comparison Tooling
 
@@ -288,15 +288,15 @@ After performing an upgrade on a state-export testnet, developers can compare th
 
 The `compare_before_after_state.py` script provides automated diff analysis:
 
-[testutil/localstride/state-export/scripts/compare\_before\_after\_state.py1-108](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/compare_before_after_state.py#L1-L108)
+[testutil/localstride/state-export/scripts/compare\_before\_after\_state.py1-108](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/compare_before_after_state.py#L1-L108)
 
 Expected differences are whitelisted:
 
-[testutil/localstride/state-export/scripts/compare\_before\_after\_state.py14-33](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/compare_before_after_state.py#L14-L33)
+[testutil/localstride/state-export/scripts/compare\_before\_after\_state.py14-33](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/compare_before_after_state.py#L14-L33)
 
 The script recursively compares JSON structures and reports unexpected differences, helping developers identify unintended state changes during upgrades.
 
-Sources: [testutil/localstride/state-export/scripts/compare\_before\_after\_state.py1-108](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/compare_before_after_state.py#L1-L108)
+Sources: [testutil/localstride/state-export/scripts/compare\_before\_after\_state.py1-108](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/compare_before_after_state.py#L1-L108)
 
 ## Mainnet State Export Setup
 
@@ -304,7 +304,7 @@ For internal Stride Labs use, mainnet state exports are created on a dedicated G
 
 The setup script downloads mainnet snapshots and configures the node:
 
-[testutil/localstride/state-export/scripts/setup\_node.sh1-21](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/setup_node.sh#L1-L21)
+[testutil/localstride/state-export/scripts/setup\_node.sh1-21](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/setup_node.sh#L1-L21)
 
 This script:
 
@@ -316,7 +316,7 @@ This script:
 
 The node is then synced to the chain head before taking a state export.
 
-Sources: [testutil/localstride/state-export/scripts/setup\_node.sh1-21](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/setup_node.sh#L1-L21) [testutil/localstride/README.md176-220](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/localstride/README.md#L176-L220)
+Sources: [testutil/localstride/state-export/scripts/setup\_node.sh1-21](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/state-export/scripts/setup_node.sh#L1-L21) [testutil/localstride/README.md176-220](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/localstride/README.md#L176-L220)
 
 ## Integration with CI/CD
 
@@ -332,11 +332,11 @@ While detailed CI/CD workflows are covered in [CI/CD Pipeline](/6-5-cicd-pipelin
 | `test-integration-docker` | Run BATS integration tests |
 | `test-integration-docker-all` | Run integration tests with all host chains |
 
-[Makefile90-113](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L90-L113)
+[Makefile90-113](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L90-L113)
 
 These targets are invoked by GitHub Actions workflows to ensure code quality and functionality before merging.
 
-Sources: [Makefile86-113](https://github.com/moonyandfriends/stride/blob/fec6f9e4/Makefile#L86-L113)
+Sources: [Makefile86-113](https://github.com/Stride-Labs/stride/blob/fec6f9e4/Makefile#L86-L113)
 
 ## Build System File Structure
 

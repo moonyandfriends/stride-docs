@@ -20,7 +20,7 @@ The keeper follows the standard Cosmos SDK keeper pattern, where each keeper pro
 
 ### Main Keeper Definition
 
-The stakeibc keeper is defined in [x/stakeibc/keeper/keeper.go27-48](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L27-L48):
+The stakeibc keeper is defined in [x/stakeibc/keeper/keeper.go27-48](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L27-L48):
 
 ```
 type Keeper struct {
@@ -46,7 +46,7 @@ type Keeper struct {
 
 This structure contains all keeper dependencies required for liquid staking operations, plus auxiliary fields for encoding, storage, and parameters.
 
-**Sources:** [x/stakeibc/keeper/keeper.go27-48](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L27-L48)
+**Sources:** [x/stakeibc/keeper/keeper.go27-48](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L27-L48)
 
 ---
 
@@ -56,7 +56,7 @@ This structure contains all keeper dependencies required for liquid staking oper
 <svg xmlns="http://www.w3.org/2000/svg" id="mermaid-42s19s6xl2t" aria-roledescription="flowchart-v2" class="flowchart" style="font-family:ui-sans-serif,-apple-system,system-ui,Segoe UI,Helvetica;font-size:16px;fill:#333;max-width:100%;touch-action:none;user-select:none;cursor:grab;min-height:fit-content;max-height:100%"><style>@keyframes edge-animation-frame{0%{stroke-dashoffset:0}}@keyframes dash{to{stroke-dashoffset:0}}#mermaid-42s19s6xl2t .edge-thickness-normal{stroke-width:1px}#mermaid-42s19s6xl2t .edge-pattern-solid{stroke-dasharray:0}#mermaid-42s19s6xl2t .marker{fill:#999;stroke:#999}#mermaid-42s19s6xl2t .marker.cross{stroke:#999}#mermaid-42s19s6xl2t .label,#mermaid-42s19s6xl2t svg{font-family:ui-sans-serif,-apple-system,system-ui,Segoe UI,Helvetica}#mermaid-42s19s6xl2t svg{font-size:16px}#mermaid-42s19s6xl2t .label{color:#333}#mermaid-42s19s6xl2t .node circle,#mermaid-42s19s6xl2t .node path,#mermaid-42s19s6xl2t .node rect{fill:#fff;stroke:#ddd;stroke-width:1px}#mermaid-42s19s6xl2t .node .label{text-align:center}#mermaid-42s19s6xl2t .flowchart-link{stroke:#999;fill:none}#mermaid-42s19s6xl2t .cluster rect{fill:#f8f8f8;stroke:#ddd;stroke-width:1px}#mermaid-42s19s6xl2t :root{--mermaid-font-family:&quot;trebuchet ms&quot;,verdana,arial,sans-serif}</style><marker id="mermaid-42s19s6xl2t_flowchart-v2-pointEnd" class="marker flowchart-v2" orient="auto"><path d="m0 0 10 5-10 5z" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-42s19s6xl2t_flowchart-v2-pointStart" class="marker flowchart-v2" orient="auto"><path d="m0 5 10 5V0z" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-42s19s6xl2t_flowchart-v2-circleEnd" class="marker flowchart-v2" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-42s19s6xl2t_flowchart-v2-circleStart" class="marker flowchart-v2" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-42s19s6xl2t_flowchart-v2-crossEnd" class="marker cross flowchart-v2" orient="auto"><path d="m1 1 9 9m0-9-9 9" class="arrowMarkerPath" style="stroke-width:2;stroke-dasharray:1,0"/></marker><marker id="mermaid-42s19s6xl2t_flowchart-v2-crossStart" class="marker cross flowchart-v2" orient="auto"><path d="m1 1 9 9m0-9-9 9" class="arrowMarkerPath" style="stroke-width:2;stroke-dasharray:1,0"/></marker><g class="root"><g class="clusters"><path id="subGraph5" d="M8 186h294.125v152H8z" class="cluster" data-look="classic"/><path id="subGraph4" d="M322.125 186h1076.563v152H322.125z" class="cluster" data-look="classic"/><path id="subGraph3" d="M1418.688 186h887.5v152h-887.5z" class="cluster" data-look="classic"/><path id="subGraph2" d="M2326.188 186h1098.766v152H2326.188z" class="cluster" data-look="classic"/><path id="subGraph1" d="M3444.953 186h1570v152h-1570z" class="cluster" data-look="classic"/><path id="subGraph0" d="M115.063 8h4754.891v128H115.063z" class="cluster" data-look="classic"/></g><g class="edgePaths"><path id="L_Keeper_Codec_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2575.219 77.869 172.455 9.689c172.456 9.688 517.368 29.065 689.823 42.92 172.456 13.855 172.456 22.189 172.456 30.522v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_Codec_0" data-points="W3sieCI6MjU3NS4yMTg3NSwieSI6NzcuODY5NDEzNDUwOTIyMDR9LHsieCI6MzYwOS45NTMxMjUsInkiOjEzNn0seyJ4IjozNjA5Ljk1MzEyNSwieSI6MTYxfSx7IngiOjM2MDkuOTUzMTI1LCJ5IjoxODZ9LHsieCI6MzYwOS45NTMxMjUsInkiOjIxMX1d"/><path id="L_Keeper_StoreKey_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2575.219 76.614 224.122 9.898c224.123 9.897 672.367 29.693 896.49 43.757 224.122 14.064 224.122 22.398 224.122 30.731v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_StoreKey_0" data-points="W3sieCI6MjU3NS4yMTg3NSwieSI6NzYuNjEzODkwMTAxODMzNDN9LHsieCI6MzkxOS45NTMxMjUsInkiOjEzNn0seyJ4IjozOTE5Ljk1MzEyNSwieSI6MTYxfSx7IngiOjM5MTkuOTUzMTI1LCJ5IjoxODZ9LHsieCI6MzkxOS45NTMxMjUsInkiOjIxMX1d"/><path id="L_Keeper_MemKey_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2575.219 75.801 275.789 10.033c275.789 10.033 827.367 30.1 1103.156 44.299 275.789 14.2 275.789 22.534 275.789 30.867v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_MemKey_0" data-points="W3sieCI6MjU3NS4yMTg3NSwieSI6NzUuODAwODUxNzY2ODE2NjJ9LHsieCI6NDIyOS45NTMxMjUsInkiOjEzNn0seyJ4Ijo0MjI5Ljk1MzEyNSwieSI6MTYxfSx7IngiOjQyMjkuOTUzMTI1LCJ5IjoxODZ9LHsieCI6NDIyOS45NTMxMjUsInkiOjIxMX1d"/><path id="L_Keeper_ParamStore_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2575.219 75.231 327.455 10.129c327.456 10.128 982.368 30.384 1309.823 44.679 327.456 14.294 327.456 22.628 327.456 30.961v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_ParamStore_0" data-points="W3sieCI6MjU3NS4yMTg3NSwieSI6NzUuMjMxNDI1MDIyMzcwMzl9LHsieCI6NDUzOS45NTMxMjUsInkiOjEzNn0seyJ4Ijo0NTM5Ljk1MzEyNSwieSI6MTYxfSx7IngiOjQ1MzkuOTUzMTI1LCJ5IjoxODZ9LHsieCI6NDUzOS45NTMxMjUsInkiOjIxMX1d"/><path id="L_Keeper_Authority_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2575.219 74.81 379.122 10.199c379.123 10.198 1137.367 30.594 1516.49 44.959 379.122 14.365 379.122 22.699 379.122 31.032v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_Authority_0" data-points="W3sieCI6MjU3NS4yMTg3NSwieSI6NzQuODEwMzg1NTMzNTQ0MTV9LHsieCI6NDg0OS45NTMxMjUsInkiOjEzNn0seyJ4Ijo0ODQ5Ljk1MzEyNSwieSI6MTYxfSx7IngiOjQ4NDkuOTUzMTI1LCJ5IjoxODZ9LHsieCI6NDg0OS45NTMxMjUsInkiOjIxMX1d"/><path id="L_Keeper_AccountKeeper_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="M2470.742 111v108" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_AccountKeeper_0" data-points="W3sieCI6MjQ3MC43NDIxODc1LCJ5IjoxMTF9LHsieCI6MjQ3MC43NDIxODc1LCJ5IjoxMzZ9LHsieCI6MjQ3MC43NDIxODc1LCJ5IjoxNjF9LHsieCI6MjQ3MC43NDIxODc1LCJ5IjoxODZ9LHsieCI6MjQ3MC43NDIxODc1LCJ5IjoyMjN9XQ=="/><path id="L_Keeper_BankKeeper_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2575.219 95.092 30.846 6.818c30.846 6.818 92.539 20.454 123.386 31.439s30.846 19.318 30.846 27.651v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_BankKeeper_0" data-points="W3sieCI6MjU3NS4yMTg3NSwieSI6OTUuMDkyMzU2MjU4MjYyOTV9LHsieCI6Mjc2MC4yOTY4NzUsInkiOjEzNn0seyJ4IjoyNzYwLjI5Njg3NSwieSI6MTYxfSx7IngiOjI3NjAuMjk2ODc1LCJ5IjoxODZ9LHsieCI6Mjc2MC4yOTY4NzUsInkiOjIxMX1d"/><path id="L_Keeper_StakingKeeper_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2575.219 83.63 78.407 8.729c78.408 8.728 235.223 26.184 313.631 39.079s78.407 21.229 78.407 29.562v58" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_StakingKeeper_0" data-points="W3sieCI6MjU3NS4yMTg3NSwieSI6ODMuNjMwMjc1ODUyNjk3Mzh9LHsieCI6MzA0NS42NjQwNjI1LCJ5IjoxMzZ9LHsieCI6MzA0NS42NjQwNjI1LCJ5IjoxNjF9LHsieCI6MzA0NS42NjQwNjI1LCJ5IjoxODZ9LHsieCI6MzA0NS42NjQwNjI1LCJ5IjoyMjN9XQ=="/><path id="L_Keeper_IBCKeeper_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2575.219 80.107 120.045 9.316c120.046 9.315 360.137 27.946 480.183 41.428s120.045 21.816 120.045 30.149v58" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_IBCKeeper_0" data-points="W3sieCI6MjU3NS4yMTg3NSwieSI6ODAuMTA3MzA1MjQ0MDEzMzN9LHsieCI6MzI5NS40OTIxODc1LCJ5IjoxMzZ9LHsieCI6MzI5NS40OTIxODc1LCJ5IjoxNjF9LHsieCI6MzI5NS40OTIxODc1LCJ5IjoxODZ9LHsieCI6MzI5NS40OTIxODc1LCJ5IjoyMjN9XQ=="/><path id="L_Keeper_ICAController_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2366.266 79.433-132.525 9.427c-132.525 9.428-397.574 28.284-530.099 41.879S1571.117 152.667 1571.117 161v58" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_ICAController_0" data-points="W3sieCI6MjM2Ni4yNjU2MjUsInkiOjc5LjQzMjU0MTMzNjY2ODA1fSx7IngiOjE1NzEuMTE3MTg3NSwieSI6MTM2fSx7IngiOjE1NzEuMTE3MTg3NSwieSI6MTYxfSx7IngiOjE1NzEuMTE3MTg3NSwieSI6MTg2fSx7IngiOjE1NzEuMTE3MTg3NSwieSI6MjIzfV0="/><path id="L_Keeper_ICQKeeper_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2366.266 82.808-85.694 8.866c-85.694 8.865-257.082 26.595-342.776 39.627s-85.694 21.366-85.694 29.699v58" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_ICQKeeper_0" data-points="W3sieCI6MjM2Ni4yNjU2MjUsInkiOjgyLjgwODM3NTIxNzg0MTU0fSx7IngiOjE4NTIuMTAxNTYyNSwieSI6MTM2fSx7IngiOjE4NTIuMTAxNTYyNSwieSI6MTYxfSx7IngiOjE4NTIuMTAxNTYyNSwieSI6MTg2fSx7IngiOjE4NTIuMTAxNTYyNSwieSI6MjIzfV0="/><path id="L_Keeper_ICACallbacks_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2366.266 92.428-37.141 7.262c-37.141 7.262-111.422 21.786-148.562 33.215-37.141 11.428-37.141 19.762-37.141 28.095v58" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_ICACallbacks_0" data-points="W3sieCI6MjM2Ni4yNjU2MjUsInkiOjkyLjQyODAwMjAwNDkxNjgyfSx7IngiOjIxNDMuNDIxODc1LCJ5IjoxMzZ9LHsieCI6MjE0My40MjE4NzUsInkiOjE2MX0seyJ4IjoyMTQzLjQyMTg3NSwieSI6MTg2fSx7IngiOjIxNDMuNDIxODc1LCJ5IjoyMjN9XQ=="/><path id="L_Keeper_RecordsKeeper_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2366.266 75.371-313.19 10.105c-313.191 10.105-939.571 30.314-1252.761 44.586S487.125 152.667 487.125 161v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_RecordsKeeper_0" data-points="W3sieCI6MjM2Ni4yNjU2MjUsInkiOjc1LjM3MDg2MjEwMDg4MTA0fSx7IngiOjQ4Ny4xMjUsInkiOjEzNn0seyJ4Ijo0ODcuMTI1LCJ5IjoxNjF9LHsieCI6NDg3LjEyNSwieSI6MTg2fSx7IngiOjQ4Ny4xMjUsInkiOjIxMX1d"/><path id="L_Keeper_RatelimitKeeper_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2366.266 75.945-265.069 10.009c-265.069 10.009-795.207 30.028-1060.276 44.204C775.852 144.333 775.852 152.667 775.852 161v58" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_RatelimitKeeper_0" data-points="W3sieCI6MjM2Ni4yNjU2MjUsInkiOjc1Ljk0NTA5MjMyNzEyMjg4fSx7IngiOjc3NS44NTE1NjI1LCJ5IjoxMzZ9LHsieCI6Nzc1Ljg1MTU2MjUsInkiOjE2MX0seyJ4Ijo3NzUuODUxNTYyNSwieSI6MTg2fSx7IngiOjc3NS44NTE1NjI1LCJ5IjoyMjN9XQ=="/><path id="L_Keeper_ICAOracleKeeper_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2366.266 76.629-223.317 9.895C1919.633 96.42 1473 116.21 1249.684 130.272S1026.367 152.667 1026.367 161v58" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_ICAOracleKeeper_0" data-points="W3sieCI6MjM2Ni4yNjU2MjUsInkiOjc2LjYyOTMzNzk0ODkzOTg1fSx7IngiOjEwMjYuMzY3MTg3NSwieSI6MTM2fSx7IngiOjEwMjYuMzY3MTg3NSwieSI6MTYxfSx7IngiOjEwMjYuMzY3MTg3NSwieSI6MTg2fSx7IngiOjEwMjYuMzY3MTg3NSwieSI6MjIzfV0="/><path id="L_Keeper_ConsumerKeeper_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2366.266 77.55-183.391 9.741c-183.391 9.742-550.172 29.226-733.562 43.134-183.391 13.908-183.391 22.242-183.391 30.575v58" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_ConsumerKeeper_0" data-points="W3sieCI6MjM2Ni4yNjU2MjUsInkiOjc3LjU0OTc5MDIzMDY0OTAyfSx7IngiOjEyNjUuOTIxODc1LCJ5IjoxMzZ9LHsieCI6MTI2NS45MjE4NzUsInkiOjE2MX0seyJ4IjoxMjY1LjkyMTg3NSwieSI6MTg2fSx7IngiOjEyNjUuOTIxODc1LCJ5IjoyMjN9XQ=="/><path id="L_Keeper_Hooks_0" marker-end="url(#mermaid-42s19s6xl2t_flowchart-v2-pointEnd)" d="m2366.266 74.887-368.534 10.186C1629.198 95.258 892.13 115.629 523.596 129.981S155.063 152.667 155.063 161v58" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_Keeper_Hooks_0" data-points="W3sieCI6MjM2Ni4yNjU2MjUsInkiOjc0Ljg4NzQ4OTE2MTg2MTl9LHsieCI6MTU1LjA2MjUsInkiOjEzNn0seyJ4IjoxNTUuMDYyNSwieSI6MTYxfSx7IngiOjE1NS4wNjI1LCJ5IjoxODZ9LHsieCI6MTU1LjA2MjUsInkiOjIyM31d"/></g><g class="nodes"><g id="flowchart-Keeper-0" class="node default"><path d="M2366.265 33h208.953v78h-208.953z" class="basic label-container"/><rect class="label" transform="translate(2396.266 48)"/></g><g id="flowchart-Codec-1" class="node default"><path d="M3479.953 211h260v102h-260z" class="basic label-container"/><rect class="label" transform="translate(3509.953 226)"/></g><g id="flowchart-StoreKey-2" class="node default"><path d="M3789.953 211h260v102h-260z" class="basic label-container"/><rect class="label" transform="translate(3819.953 226)"/></g><g id="flowchart-MemKey-3" class="node default"><path d="M4099.953 211h260v102h-260z" class="basic label-container"/><rect class="label" transform="translate(4129.953 226)"/></g><g id="flowchart-ParamStore-4" class="node default"><path d="M4409.953 211h260v102h-260z" class="basic label-container"/><rect class="label" transform="translate(4439.953 226)"/></g><g id="flowchart-Authority-5" class="node default"><path d="M4719.953 211h260v102h-260z" class="basic label-container"/><rect class="label" transform="translate(4749.953 226)"/></g><g id="flowchart-AccountKeeper-6" class="node default"><path d="M2361.187 223h219.11v78h-219.11z" class="basic label-container"/><rect class="label" transform="translate(2391.188 238)"/></g><g id="flowchart-BankKeeper-7" class="node default"><path d="M2630.297 211h260v102h-260z" class="basic label-container"/><rect class="label" transform="translate(2660.297 226)"/></g><g id="flowchart-StakingKeeper-8" class="node default"><path d="M2940.297 223h210.734v78h-210.734z" class="basic label-container"/><rect class="label" transform="translate(2970.297 238)"/></g><g id="flowchart-IBCKeeper-9" class="node default"><path d="M3201.031 223h188.922v78h-188.922z" class="basic label-container"/><rect class="label" transform="translate(3231.031 238)"/></g><g id="flowchart-ICAController-10" class="node default"><path d="M1453.687 223h234.86v78h-234.86z" class="basic label-container"/><rect class="label" transform="translate(1483.688 238)"/></g><g id="flowchart-ICQKeeper-11" class="node default"><path d="M1738.547 223h227.109v78h-227.11z" class="basic label-container"/><rect class="label" transform="translate(1768.547 238)"/></g><g id="flowchart-ICACallbacks-12" class="node default"><path d="M2015.656 223h255.53v78h-255.53z" class="basic label-container"/><rect class="label" transform="translate(2045.656 238)"/></g><g id="flowchart-RecordsKeeper-13" class="node default"><path d="M357.125 211h260v102h-260z" class="basic label-container"/><rect class="label" transform="translate(387.125 226)"/></g><g id="flowchart-RatelimitKeeper-14" class="node default"><path d="M667.125 223h217.453v78H667.125z" class="basic label-container"/><rect class="label" transform="translate(697.125 238)"/></g><g id="flowchart-ICAOracleKeeper-15" class="node default"><path d="M934.578 223h183.578v78H934.578z" class="basic label-container"/><rect class="label" transform="translate(964.578 238)"/></g><g id="flowchart-ConsumerKeeper-16" class="node default"><path d="M1168.156 223h195.53v78h-195.53z" class="basic label-container"/><rect class="label" transform="translate(1198.156 238)"/></g><g id="flowchart-Hooks-17" class="node default"><path d="M43 223h224.125v78H43z" class="basic label-container"/><rect class="label" transform="translate(73 238)"/></g></g></g></svg>
 </div>
 
-**Sources:** [x/stakeibc/keeper/keeper.go27-48](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L27-L48)
+**Sources:** [x/stakeibc/keeper/keeper.go27-48](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L27-L48)
 
 ---
 
@@ -68,8 +68,8 @@ This structure contains all keeper dependencies required for liquid staking oper
 
 The codec handles protobuf serialization and deserialization of data structures. It is used extensively for:
 
-- Marshaling host zones for storage: [x/stakeibc/keeper/host\_zone.go26](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L26-L26)
-- Unmarshaling host zones from storage: [x/stakeibc/keeper/host\_zone.go37](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L37-L37)
+- Marshaling host zones for storage: [x/stakeibc/keeper/host\_zone.go26](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L26-L26)
+- Unmarshaling host zones from storage: [x/stakeibc/keeper/host\_zone.go37](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L37-L37)
 - Encoding/decoding all protobuf messages
 
 ### Store Keys
@@ -94,7 +94,7 @@ Manages module parameters that control operational behavior. Parameters include:
 - `DefaultMaxRedemptionRateThreshold`: Maximum redemption rate bound (default: 150%)
 - `ValidatorWeightCap`: Maximum validator weight percentage (default: 10%)
 
-See [x/stakeibc/types/params.go11-50](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/params.go#L11-L50) for complete parameter definitions.
+See [x/stakeibc/types/params.go11-50](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/params.go#L11-L50) for complete parameter definitions.
 
 ### Authority
 
@@ -102,7 +102,7 @@ See [x/stakeibc/types/params.go11-50](https://github.com/moonyandfriends/stride/
 
 The authority address (typically the governance module) that is authorized to execute privileged operations like updating parameters or halting host zones.
 
-**Sources:** [x/stakeibc/keeper/keeper.go27-48](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L27-L48) [x/stakeibc/types/params.go11-50](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/params.go#L11-L50)
+**Sources:** [x/stakeibc/keeper/keeper.go27-48](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L27-L48) [x/stakeibc/types/params.go11-50](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/params.go#L11-L50)
 
 ---
 
@@ -116,9 +116,9 @@ The authority address (typically the governance module) that is authorized to ex
 
 **Key Operations:**
 
-- Create module accounts for host zone deposits: [x/stakeibc/keeper/host\_zone.go139-141](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L139-L141)
-- Remove module accounts during host zone cleanup: [x/stakeibc/keeper/host\_zone.go139-141](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L139-L141)
-- Retrieve all accounts for token burning: [x/stakeibc/keeper/host\_zone.go120](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L120-L120)
+- Create module accounts for host zone deposits: [x/stakeibc/keeper/host\_zone.go139-141](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L139-L141)
+- Remove module accounts during host zone cleanup: [x/stakeibc/keeper/host\_zone.go139-141](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L139-L141)
+- Retrieve all accounts for token burning: [x/stakeibc/keeper/host\_zone.go120](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L120-L120)
 - Get module account addresses for reward collection
 
 **Example Usage:**
@@ -139,7 +139,7 @@ account := k.AccountKeeper.GetAccount(ctx, depositAddress)
 
 - Transfer tokens between accounts
 - Mint stTokens during liquid staking
-- Burn stTokens during redemption: [x/stakeibc/keeper/host\_zone.go126-128](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L126-L128)
+- Burn stTokens during redemption: [x/stakeibc/keeper/host\_zone.go126-128](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L126-L128)
 - Query token balances
 - Get token supply information
 
@@ -181,7 +181,7 @@ k.bankKeeper.BurnCoins(ctx, types.ModuleName, stTokensToBurn)
 
 **Usage Context:** While stakeibc uses IBCKeeper indirectly through other keepers (ICA, ICQ), it provides the foundational cross-chain communication layer.
 
-**Sources:** [x/stakeibc/keeper/host\_zone.go120-141](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L120-L141)
+**Sources:** [x/stakeibc/keeper/host\_zone.go120-141](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L120-L141)
 
 ---
 
@@ -270,7 +270,7 @@ k.bankKeeper.BurnCoins(ctx, types.ModuleName, stTokensToBurn)
 
 For details on the callback system, see [ICA Callback System](/5-6-ica-callback-system).
 
-**Sources:** [x/stakeibc/keeper/keeper.go35-42](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L35-L42)
+**Sources:** [x/stakeibc/keeper/keeper.go35-42](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L35-L42)
 
 ---
 
@@ -293,7 +293,7 @@ For details on the callback system, see [ICA Callback System](/5-6-ica-callback-
 
 - Create/read/update/delete records
 - Transfer IBC tokens (via embedded TransferKeeper)
-- Set total escrow amounts: [x/stakeibc/keeper/host\_zone.go132](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L132-L132)
+- Set total escrow amounts: [x/stakeibc/keeper/host\_zone.go132](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L132-L132)
 - Query records by host zone or status
 
 **Example Usage:**
@@ -315,8 +315,8 @@ for _, depositRecord := range k.RecordsKeeper.GetAllDepositRecord(ctx) {
 
 **Key Operations:**
 
-- Add/remove whitelisted address pairs: [x/stakeibc/keeper/host\_zone.go171-175](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L171-L175)
-- Add/remove blacklisted denoms: [x/stakeibc/keeper/host\_zone.go178](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L178-L178)
+- Add/remove whitelisted address pairs: [x/stakeibc/keeper/host\_zone.go171-175](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L171-L175)
+- Add/remove blacklisted denoms: [x/stakeibc/keeper/host\_zone.go178](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L178-L178)
 - Check transfer amounts against configured thresholds
 - Track transfer quotas and time windows
 
@@ -356,7 +356,7 @@ These whitelist entries bypass rate limits for critical protocol operations.
 
 **Context:** Used when Stride operates as a consumer chain secured by a provider chain (e.g., Cosmos Hub).
 
-**Sources:** [x/stakeibc/keeper/host\_zone.go132-178](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L132-L178) [x/stakeibc/keeper/keeper.go43-46](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L43-L46)
+**Sources:** [x/stakeibc/keeper/host\_zone.go132-178](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L132-L178) [x/stakeibc/keeper/keeper.go43-46](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L43-L46)
 
 ---
 
@@ -370,7 +370,7 @@ The stakeibc keeper is constructed in the application's initialization sequence 
 
 ### NewKeeper Function
 
-Defined in [x/stakeibc/keeper/keeper.go50-91](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L50-L91):
+Defined in [x/stakeibc/keeper/keeper.go50-91](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L50-L91):
 
 **Parameters:**
 
@@ -393,11 +393,11 @@ Defined in [x/stakeibc/keeper/keeper.go50-91](https://github.com/moonyandfriends
 
 **Initialization Steps:**
 
-1. Check if parameter key table is set: [x/stakeibc/keeper/keeper.go69](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L69-L69)
-2. If not set, initialize with default table: [x/stakeibc/keeper/keeper.go70](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L70-L70)
-3. Construct and return keeper with all dependencies: [x/stakeibc/keeper/keeper.go73-90](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L73-L90)
+1. Check if parameter key table is set: [x/stakeibc/keeper/keeper.go69](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L69-L69)
+2. If not set, initialize with default table: [x/stakeibc/keeper/keeper.go70](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L70-L70)
+3. Construct and return keeper with all dependencies: [x/stakeibc/keeper/keeper.go73-90](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L73-L90)
 
-**Sources:** [x/stakeibc/keeper/keeper.go50-91](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L50-L91)
+**Sources:** [x/stakeibc/keeper/keeper.go50-91](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L50-L91)
 
 ---
 
@@ -413,7 +413,7 @@ The following diagram illustrates how multiple keepers interact during common ho
 
 ### Multi-Keeper Operation Example: UnregisterHostZone
 
-The `UnregisterHostZone` function demonstrates complex keeper orchestration [x/stakeibc/keeper/host\_zone.go112-184](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L112-L184):
+The `UnregisterHostZone` function demonstrates complex keeper orchestration [x/stakeibc/keeper/host\_zone.go112-184](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L112-L184):
 
 | Step | Keeper Used | Operation | Purpose |
 | --- | --- | --- | --- |
@@ -435,7 +435,7 @@ The `UnregisterHostZone` function demonstrates complex keeper orchestration [x/s
 | 16 | RatelimitKeeper | RemoveDenomFromBlacklist | Remove blacklisted denom |
 | 17 | stakeibc | RemoveHostZone | Delete host zone struct |
 
-**Sources:** [x/stakeibc/keeper/host\_zone.go112-184](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L112-L184)
+**Sources:** [x/stakeibc/keeper/host\_zone.go112-184](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L112-L184)
 
 ---
 
@@ -451,27 +451,27 @@ func (k Keeper) GetParam(ctx sdk.Context, key []byte) uint64
 
 Common parameters accessed:
 
-- `types.KeyBufferSize`: ICA timeout buffer calculation [x/stakeibc/keeper/keeper.go120](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L120-L120)
-- `types.KeyDefaultMinRedemptionRateThreshold`: Safety bounds [x/stakeibc/keeper/keeper.go138](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L138-L138)
-- `types.KeyDefaultMaxRedemptionRateThreshold`: Safety bounds [x/stakeibc/keeper/keeper.go145](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L145-L145)
+- `types.KeyBufferSize`: ICA timeout buffer calculation [x/stakeibc/keeper/keeper.go120](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L120-L120)
+- `types.KeyDefaultMinRedemptionRateThreshold`: Safety bounds [x/stakeibc/keeper/keeper.go138](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L138-L138)
+- `types.KeyDefaultMaxRedemptionRateThreshold`: Safety bounds [x/stakeibc/keeper/keeper.go145](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L145-L145)
 
 ### Safety Bounds Calculation
 
 The keeper provides methods to calculate redemption rate bounds using parameters and host zone overrides:
 
-**GetOuterSafetyBounds** [x/stakeibc/keeper/keeper.go136-153](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L136-L153):
+**GetOuterSafetyBounds** [x/stakeibc/keeper/keeper.go136-153](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L136-L153):
 
 - Retrieves default bounds from parameters
 - Overrides with host-zone-specific bounds if set
 - Returns (minBound, maxBound)
 
-**GetInnerSafetyBounds** [x/stakeibc/keeper/keeper.go155-167](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L155-L167):
+**GetInnerSafetyBounds** [x/stakeibc/keeper/keeper.go155-167](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L155-L167):
 
 - Starts with outer bounds
 - Applies tighter inner bounds if configured
 - Used for calibration checks
 
-**Sources:** [x/stakeibc/keeper/keeper.go113-167](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L113-L167)
+**Sources:** [x/stakeibc/keeper/keeper.go113-167](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L113-L167)
 
 ---
 
@@ -500,7 +500,7 @@ The following table summarizes all keeper dependencies:
 
 **Export Status:** Public keepers are exported (uppercase field name) and can be accessed by other modules. Private keepers are lowercase and internal to the package.
 
-**Sources:** [x/stakeibc/keeper/keeper.go27-48](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L27-L48)
+**Sources:** [x/stakeibc/keeper/keeper.go27-48](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L27-L48)
 
 ---
 
@@ -510,25 +510,25 @@ When keeper operations fail, the stakeibc module uses typed errors for clear deb
 
 **Host Zone Errors:**
 
-- `ErrHostZoneNotFound`: [x/stakeibc/types/errors.go27](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L27-L27)
-- `ErrHaltedHostZone`: [x/stakeibc/types/errors.go49](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L49-L49)
-- `ErrInvalidHostZone`: [x/stakeibc/types/errors.go11](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L11-L11)
+- `ErrHostZoneNotFound`: [x/stakeibc/types/errors.go27](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L27-L27)
+- `ErrHaltedHostZone`: [x/stakeibc/types/errors.go49](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L49-L49)
+- `ErrInvalidHostZone`: [x/stakeibc/types/errors.go11](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L11-L11)
 
 **ICA/ICQ Errors:**
 
-- `ErrICAAccountNotFound`: [x/stakeibc/types/errors.go39](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L39-L39)
-- `ErrICATxFailed`: [x/stakeibc/types/errors.go40](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L40-L40)
-- `ErrICQFailed`: [x/stakeibc/types/errors.go41](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L41-L41)
+- `ErrICAAccountNotFound`: [x/stakeibc/types/errors.go39](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L39-L39)
+- `ErrICATxFailed`: [x/stakeibc/types/errors.go40](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L40-L40)
+- `ErrICQFailed`: [x/stakeibc/types/errors.go41](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L41-L41)
 
 **Safety Errors:**
 
-- `ErrRedemptionRateOutsideSafetyBounds`: [x/stakeibc/types/errors.go35](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L35-L35)
-- `ErrSlashExceedsSafetyThreshold`: [x/stakeibc/types/errors.go43](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L43-L43)
-- `ErrCalibrationThresholdExceeded`: [x/stakeibc/types/errors.go59](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L59-L59)
+- `ErrRedemptionRateOutsideSafetyBounds`: [x/stakeibc/types/errors.go35](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L35-L35)
+- `ErrSlashExceedsSafetyThreshold`: [x/stakeibc/types/errors.go43](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L43-L43)
+- `ErrCalibrationThresholdExceeded`: [x/stakeibc/types/errors.go59](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L59-L59)
 
 For a complete error catalog, see [Error Types](/8-3-error-types).
 
-**Sources:** [x/stakeibc/types/errors.go8-73](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L8-L73)
+**Sources:** [x/stakeibc/types/errors.go8-73](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L8-L73)
 
 ---
 

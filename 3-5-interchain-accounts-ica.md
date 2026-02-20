@@ -6,7 +6,7 @@ This document describes how Stride uses Interchain Accounts (ICA) to perform rem
 
 For information about how ICA callbacks are registered and executed, see [ICA Callback System](/5-6-ica-callback-system). For details on Interchain Queries (ICQ), which complement ICA for reading remote state, see [Interchain Queries (ICQ)](/3-6-interchain-queries-icq).
 
-**Sources:** [app/app.go116-123](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/app.go#L116-L123) [x/stakeibc/keeper/hooks.go1-183](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L1-L183)
+**Sources:** [app/app.go116-123](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/app.go#L116-L123) [x/stakeibc/keeper/hooks.go1-183](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L1-L183)
 
 ---
 
@@ -20,7 +20,7 @@ Stride acts as both an ICA controller (to control accounts on host chains) and a
 
 **Diagram: ICA Architecture Components and Data Flow**
 
-**Sources:** [app/app.go284-305](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/app.go#L284-L305) [app/app.go449-454](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/app.go#L449-L454) [x/stakeibc/keeper/hooks.go1-10](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L1-L10)
+**Sources:** [app/app.go284-305](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/app.go#L284-L305) [app/app.go449-454](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/app.go#L449-L454) [x/stakeibc/keeper/hooks.go1-10](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L1-L10)
 
 ---
 
@@ -44,7 +44,7 @@ Stride maintains multiple ICA accounts on each host chain, with each account ser
 
 **Diagram: ICA Account Types and Token Flow**
 
-**Sources:** [app/app.go298-305](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/app.go#L298-L305) [x/stakeibc/keeper/hooks.go127-139](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L127-L139)
+**Sources:** [app/app.go298-305](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/app.go#L298-L305) [x/stakeibc/keeper/hooks.go127-139](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L127-L139)
 
 ---
 
@@ -67,7 +67,7 @@ The ICA transaction flow involves several key functions:
 - **`PacketID`**: Generates a unique identifier from `{portId}.{channelId}.{sequence}`
 - **`CallbackData`**: Stores the callback ID and arguments associated with a packet
 
-**Sources:** [x/stakeibc/keeper/hooks.go174-182](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L174-L182) [x/icacallbacks/keeper/keeper.go72-95](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/icacallbacks/keeper/keeper.go#L72-L95)
+**Sources:** [x/stakeibc/keeper/hooks.go174-182](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L174-L182) [x/icacallbacks/keeper/keeper.go72-95](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/icacallbacks/keeper/keeper.go#L72-L95)
 
 ---
 
@@ -103,7 +103,7 @@ The callback receives:
 - **ackResponse**: Parsed acknowledgement indicating success/failure and response data
 - **args**: Callback-specific arguments encoded as bytes (typically marshaled protobuf)
 
-**Sources:** [x/icacallbacks/types/callbacks.go1-17](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/icacallbacks/types/callbacks.go#L1-L17) [x/stakeibc/keeper/icacallbacks.go1-28](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/icacallbacks.go#L1-L28) [x/icacallbacks/keeper/keeper.go72-95](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/icacallbacks/keeper/keeper.go#L72-L95)
+**Sources:** [x/icacallbacks/types/callbacks.go1-17](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/icacallbacks/types/callbacks.go#L1-L17) [x/stakeibc/keeper/icacallbacks.go1-28](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/icacallbacks.go#L1-L28) [x/icacallbacks/keeper/keeper.go72-95](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/icacallbacks/keeper/keeper.go#L72-L95)
 
 ---
 
@@ -137,7 +137,7 @@ Stride's liquid staking operations are orchestrated through epoch-driven ICA tra
 
 **RebalanceAllHostZones**: Compares actual delegations to target weights and submits `MsgBeginRedelegate` transactions to rebalance the stake distribution.
 
-**Sources:** [x/stakeibc/keeper/hooks.go18-99](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L18-L99) [x/stakeibc/keeper/hooks.go127-153](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L127-L153)
+**Sources:** [x/stakeibc/keeper/hooks.go18-99](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L18-L99) [x/stakeibc/keeper/hooks.go127-153](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L127-L153)
 
 ---
 
@@ -166,7 +166,7 @@ ICA transactions are constructed by:
 4. Setting a timeout timestamp
 5. Registering callback data with the packet sequence number
 
-**Sources:** [x/stakeibc/keeper/hooks.go169-182](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L169-L182) [x/stakeibc/types/callbacks.pb.go1-600](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/callbacks.pb.go#L1-L600)
+**Sources:** [x/stakeibc/keeper/hooks.go169-182](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L169-L182) [x/stakeibc/types/callbacks.pb.go1-600](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/callbacks.pb.go#L1-L600)
 
 ---
 
@@ -209,7 +209,7 @@ For example:
 
 This format ensures unique ICA accounts per chain and account type.
 
-**Sources:** [app/app.go284-305](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/app.go#L284-L305) [x/stakeibc/keeper/hooks.go174-182](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L174-L182)
+**Sources:** [app/app.go284-305](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/app.go#L284-L305) [x/stakeibc/keeper/hooks.go174-182](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L174-L182)
 
 ---
 
@@ -247,7 +247,7 @@ Callbacks receive the parsed `AcknowledgementResponse` and handle errors appropr
 - Unbonding failures: Retry or mark record for manual intervention
 - Reinvestment failures: Log error but do not halt operations
 
-**Sources:** [x/icacallbacks/keeper/keeper.go72-95](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/icacallbacks/keeper/keeper.go#L72-L95)
+**Sources:** [x/icacallbacks/keeper/keeper.go72-95](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/icacallbacks/keeper/keeper.go#L72-L95)
 
 ---
 
@@ -274,7 +274,7 @@ ICA accounts have **no private keys** stored anywhere. They are controlled exclu
 
 This design eliminates private key management risks while enabling sophisticated cross-chain operations.
 
-**Sources:** [app/app.go449-454](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/app.go#L449-L454) [x/stakeibc/keeper/hooks.go174-182](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L174-L182)
+**Sources:** [app/app.go449-454](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/app.go#L449-L454) [x/stakeibc/keeper/hooks.go174-182](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L174-L182)
 
 ---
 
@@ -298,4 +298,4 @@ When developing ICA features:
 4. Verify packet construction and acknowledgement parsing
 5. Test error handling for timeout and execution failure scenarios
 
-**Sources:** [app/apptesting/test\_helpers.go1-600](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/apptesting/test_helpers.go#L1-L600) [testutil/network/network.go1-200](https://github.com/moonyandfriends/stride/blob/fec6f9e4/testutil/network/network.go#L1-L200)
+**Sources:** [app/apptesting/test\_helpers.go1-600](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/apptesting/test_helpers.go#L1-L600) [testutil/network/network.go1-200](https://github.com/Stride-Labs/stride/blob/fec6f9e4/testutil/network/network.go#L1-L200)

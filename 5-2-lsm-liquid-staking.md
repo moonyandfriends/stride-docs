@@ -32,7 +32,7 @@ LSM liquid staking enables users to convert LSM tokenized shares into Stride's s
 
 LSM tokens follow the denomination format: `{validatorAddress}/{recordId}`. When transferred via IBC to Stride, they become IBC vouchers with the standard `ibc/` prefix.
 
-**Sources:** [x/stakeibc/keeper/msg\_server.go314-388](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L314-L388)
+**Sources:** [x/stakeibc/keeper/msg\_server.go314-388](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L314-L388)
 
 ---
 
@@ -49,7 +49,7 @@ The transaction is split into two phases to accommodate validator slash checking
 1. **Start Phase**: Validates the request and creates an LSM token deposit record
 2. **Finish Phase**: Completes the transaction by minting stTokens and initiating detokenization
 
-**Sources:** [x/stakeibc/keeper/msg\_server.go332-388](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L332-L388) [x/stakeibc/keeper/lsm\_liquid\_stake.go137-197](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L137-L197)
+**Sources:** [x/stakeibc/keeper/msg\_server.go332-388](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L332-L388) [x/stakeibc/keeper/lsm\_liquid\_stake.go137-197](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L137-L197)
 
 ---
 
@@ -65,7 +65,7 @@ The transaction is split into two phases to accommodate validator slash checking
 
 The `TransactionComplete` field in the response indicates whether the transaction finished synchronously (`true`) or requires an ICQ callback to complete (`false`).
 
-**Sources:** [x/stakeibc/types/tx.pb.go254-349](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/tx.pb.go#L254-L349) [proto/stride/stakeibc/tx.proto96-107](https://github.com/moonyandfriends/stride/blob/fec6f9e4/proto/stride/stakeibc/tx.proto#L96-L107)
+**Sources:** [x/stakeibc/types/tx.pb.go254-349](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/tx.pb.go#L254-L349) [proto/stride/stakeibc/tx.proto96-107](https://github.com/Stride-Labs/stride/blob/fec6f9e4/proto/stride/stakeibc/tx.proto#L96-L107)
 
 ---
 
@@ -81,15 +81,15 @@ The `StartLSMLiquidStake` function performs the following validations:
 
 **Diagram: LSM Liquid Stake Validation Steps**
 
-**Sources:** [x/stakeibc/keeper/lsm\_liquid\_stake.go7-135](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L7-L135)
+**Sources:** [x/stakeibc/keeper/lsm\_liquid\_stake.go7-135](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L7-L135)
 
 ### Key Functions
 
 | Function | Location | Purpose |
 | --- | --- | --- |
-| `StartLSMLiquidStake` | [x/stakeibc/keeper/lsm\_liquid\_stake.go7-135](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L7-L135) | Initiates LSM liquid stake transaction |
-| `ParseLSMTokenDenom` | [x/stakeibc/keeper/lsm\_liquid\_stake.go199-233](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L199-L233) | Extracts validator address from LSM token denom |
-| `GetValidatorFromLSMTokenDenom` | [x/stakeibc/keeper/lsm\_liquid\_stake.go235-279](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L235-L279) | Retrieves validator object from parsed denom |
+| `StartLSMLiquidStake` | [x/stakeibc/keeper/lsm\_liquid\_stake.go7-135](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L7-L135) | Initiates LSM liquid stake transaction |
+| `ParseLSMTokenDenom` | [x/stakeibc/keeper/lsm\_liquid\_stake.go199-233](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L199-L233) | Extracts validator address from LSM token denom |
+| `GetValidatorFromLSMTokenDenom` | [x/stakeibc/keeper/lsm\_liquid\_stake.go235-279](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L235-L279) | Retrieves validator object from parsed denom |
 
 ---
 
@@ -113,7 +113,7 @@ LSM deposits are tracked separately from standard deposits using the `LSMTokenDe
 | `DETOKENIZATION_IN_PROGRESS` | ICA detokenization transaction submitted | `DETOKENIZED` |
 | `DETOKENIZED` | Tokens converted back to native delegation | N/A (record complete) |
 
-**Sources:** [x/records/types/records.pb.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/records/types/records.pb.go) [x/stakeibc/keeper/lsm\_liquid\_stake.go281-365](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L281-L365)
+**Sources:** [x/records/types/records.pb.go](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/records/types/records.pb.go) [x/stakeibc/keeper/lsm\_liquid\_stake.go281-365](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L281-L365)
 
 ---
 
@@ -137,7 +137,7 @@ The key steps are:
 4. **Update Record**: LSM deposit status advances to prepare for detokenization
 5. **Queue Detokenization**: Record is added to the pending detokenizations list
 
-**Sources:** [x/stakeibc/keeper/lsm\_liquid\_stake.go454-577](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L454-L577)
+**Sources:** [x/stakeibc/keeper/lsm\_liquid\_stake.go454-577](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L454-L577)
 
 ---
 
@@ -163,7 +163,7 @@ To protect against slashed validators, Stride periodically queries the validator
 
 The validator is queried when the cumulative LSM deposits reach the checkpoint threshold, ensuring that large deposits don't proceed without verifying the validator hasn't been slashed.
 
-**Sources:** [x/stakeibc/keeper/lsm\_liquid\_stake.go137-197](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L137-L197) [x/stakeibc/types/params.pb.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/params.pb.go)
+**Sources:** [x/stakeibc/keeper/lsm\_liquid\_stake.go137-197](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L137-L197) [x/stakeibc/types/params.pb.go](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/params.pb.go)
 
 ---
 
@@ -192,7 +192,7 @@ MsgRedeemTokensForShares {
 
 This transaction is batched and executed during epoch processing via the delegation ICA account.
 
-**Sources:** [x/stakeibc/keeper/lsm\_liquid\_stake.go579-688](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L579-L688)
+**Sources:** [x/stakeibc/keeper/lsm\_liquid\_stake.go579-688](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L579-L688)
 
 ---
 
@@ -223,7 +223,7 @@ strided tx stakeibc lsm-liquid-stake 1000000 \
 
 - `transaction_complete`: Boolean indicating if the transaction finished immediately (`true`) or requires an ICQ callback (`false`)
 
-**Sources:** [x/stakeibc/client/cli/tx.go98-130](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L98-L130)
+**Sources:** [x/stakeibc/client/cli/tx.go98-130](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L98-L130)
 
 ---
 
@@ -239,7 +239,7 @@ For LSM liquid staking to be available on a host zone, the following must be con
 
 The `lsm_liquid_stake_enabled` flag is set during host zone registration via the `MsgRegisterHostZone` message.
 
-**Sources:** [x/stakeibc/types/host\_zone.pb.go144](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/host_zone.pb.go#L144-L144) [proto/stride/stakeibc/host\_zone.proto136](https://github.com/moonyandfriends/stride/blob/fec6f9e4/proto/stride/stakeibc/host_zone.proto#L136-L136)
+**Sources:** [x/stakeibc/types/host\_zone.pb.go144](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/host_zone.pb.go#L144-L144) [proto/stride/stakeibc/host\_zone.proto136](https://github.com/Stride-Labs/stride/blob/fec6f9e4/proto/stride/stakeibc/host_zone.proto#L136-L136)
 
 ---
 
@@ -255,7 +255,7 @@ The `lsm_liquid_stake_enabled` flag is set during host zone registration via the
 | `ErrInvalidLSMTokenBaseDenom` | Cannot parse validator address from denom | Token parsing |
 | `ErrRedemptionRateOutsideSafetyBounds` | Redemption rate exceeds safety bounds | Rate validation |
 
-**Sources:** [x/stakeibc/types/errors.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/errors.go) [x/stakeibc/keeper/lsm\_liquid\_stake.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go)
+**Sources:** [x/stakeibc/types/errors.go](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/errors.go) [x/stakeibc/keeper/lsm\_liquid\_stake.go](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go)
 
 ---
 
@@ -271,7 +271,7 @@ LSM detokenization is triggered automatically during Stride epoch processing.
 
 The detokenization process runs alongside normal delegation operations, ensuring that LSM tokens are converted back to native delegations efficiently.
 
-**Sources:** [x/stakeibc/keeper/hooks.go66-69](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L66-L69) [x/stakeibc/keeper/lsm\_liquid\_stake.go579-688](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L579-L688)
+**Sources:** [x/stakeibc/keeper/hooks.go66-69](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L66-L69) [x/stakeibc/keeper/lsm\_liquid\_stake.go579-688](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go#L579-L688)
 
 ---
 
@@ -283,4 +283,4 @@ The detokenization process runs alongside normal delegation operations, ensuring
 
 **Diagram: End-to-End LSM Liquid Staking Data Flow**
 
-**Sources:** [x/stakeibc/keeper/lsm\_liquid\_stake.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go) [x/stakeibc/keeper/msg\_server.go332-388](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L332-L388)
+**Sources:** [x/stakeibc/keeper/lsm\_liquid\_stake.go](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go) [x/stakeibc/keeper/msg\_server.go332-388](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L332-L388)

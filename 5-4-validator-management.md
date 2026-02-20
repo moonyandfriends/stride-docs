@@ -30,7 +30,7 @@ Each host zone maintains a list of validators stored in the `HostZone.Validators
 | `SharesToTokensRate` | Exchange rate between validator shares and tokens (detects slashing) |
 | `DelegationChangesInProgress` | Counter for in-flight delegation/undelegation operations |
 
-Sources: [proto/stride/stakeibc/host\_zone.proto25-146](https://github.com/moonyandfriends/stride/blob/fec6f9e4/proto/stride/stakeibc/host_zone.proto#L25-L146) [proto/stride/stakeibc/validator.proto](https://github.com/moonyandfriends/stride/blob/fec6f9e4/proto/stride/stakeibc/validator.proto)
+Sources: [proto/stride/stakeibc/host\_zone.proto25-146](https://github.com/Stride-Labs/stride/blob/fec6f9e4/proto/stride/stakeibc/host_zone.proto#L25-L146) [proto/stride/stakeibc/validator.proto](https://github.com/Stride-Labs/stride/blob/fec6f9e4/proto/stride/stakeibc/validator.proto)
 
 ---
 
@@ -63,7 +63,7 @@ When adding validators, the following checks are performed:
 2. **Weight Cap Check**: After adding all validators, no validator's weight percentage can exceed 10% (when there are ≥10 validators)
 3. **ICQ Submission**: A shares-to-tokens rate query is submitted for each new validator to establish their baseline rate
 
-Sources: [x/stakeibc/keeper/msg\_server.go87-107](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L87-L107) [x/stakeibc/client/cli/tx.go329-372](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L329-L372) [x/stakeibc/keeper/validator.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/validator.go)
+Sources: [x/stakeibc/keeper/msg\_server.go87-107](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L87-L107) [x/stakeibc/client/cli/tx.go329-372](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L329-L372) [x/stakeibc/keeper/validator.go](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/validator.go)
 
 ---
 
@@ -93,7 +93,7 @@ strided tx stakeibc change-validator-weights [host-zone] [weights.json]
 
 The algorithm in `GetTargetValAmtsForHostZone` distributes delegations proportionally based on weights, with any rounding remainder going to the highest-weighted validator.
 
-Sources: [x/stakeibc/keeper/host\_zone.go231-281](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L231-L281) [x/stakeibc/keeper/msg\_server.go120-152](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L120-L152) [x/stakeibc/client/cli/tx.go374-471](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L374-L471)
+Sources: [x/stakeibc/keeper/host\_zone.go231-281](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L231-L281) [x/stakeibc/keeper/msg\_server.go120-152](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L120-L152) [x/stakeibc/client/cli/tx.go374-471](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L374-L471)
 
 ---
 
@@ -113,7 +113,7 @@ Validators can be removed from a host zone using the `MsgDeleteValidator` transa
 - No undelegations can be in progress (`DelegationChangesInProgress == 0`)
 - The validator will be completely removed from the host zone's validator set
 
-Sources: [x/stakeibc/keeper/msg\_server.go109-118](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L109-L118) [x/stakeibc/keeper/validator.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/validator.go) [x/stakeibc/client/cli/tx.go473-502](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L473-L502)
+Sources: [x/stakeibc/keeper/msg\_server.go109-118](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L109-L118) [x/stakeibc/keeper/validator.go](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/validator.go) [x/stakeibc/client/cli/tx.go473-502](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L473-L502)
 
 ---
 
@@ -134,7 +134,7 @@ To prevent excessive centralization, Stride enforces a weight cap that limits an
 - Calculated as: `(validator.Weight / totalWeight) * 100`
 - Maximum allowed percentage: 10%
 
-Sources: [x/stakeibc/keeper/validator.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/validator.go) [x/stakeibc/keeper/host\_zone.go19-21](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L19-L21)
+Sources: [x/stakeibc/keeper/validator.go](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/validator.go) [x/stakeibc/keeper/host\_zone.go19-21](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L19-L21)
 
 ---
 
@@ -155,7 +155,7 @@ Rebalancing redistributes stake across validators according to their configured 
 - For a 21-day unbonding period, rebalancing occurs every 22 days
 - The buffer prevents race conditions during the unbonding completion
 
-Sources: [x/stakeibc/keeper/rebalance.go33-59](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/rebalance.go#L33-L59)
+Sources: [x/stakeibc/keeper/rebalance.go33-59](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/rebalance.go#L33-L59)
 
 ### Rebalancing Algorithm
 
@@ -174,7 +174,7 @@ The rebalancing process identifies validators with surplus stake and those with 
 5. **Batch and Submit**: Group messages in batches of 5 and submit via ICA
 6. **Track In-Progress**: Flag validators with `DelegationChangesInProgress` to prevent concurrent operations
 
-Sources: [x/stakeibc/keeper/rebalance.go62-268](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/rebalance.go#L62-L268) [x/stakeibc/keeper/host\_zone.go231-281](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L231-L281)
+Sources: [x/stakeibc/keeper/rebalance.go62-268](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/rebalance.go#L62-L268) [x/stakeibc/keeper/host\_zone.go231-281](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L231-L281)
 
 ### Rebalancing Example
 
@@ -213,7 +213,7 @@ strided tx stakeibc rebalance-validators [host-zone] [num-rebalance]
 
 The `num-rebalance` parameter is currently unused and will rebalance all validators regardless of the value provided.
 
-Sources: [x/stakeibc/keeper/msg\_server.go154-162](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L154-L162) [x/stakeibc/client/cli/tx.go296-327](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L296-L327)
+Sources: [x/stakeibc/keeper/msg\_server.go154-162](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L154-L162) [x/stakeibc/client/cli/tx.go296-327](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L296-L327)
 
 ---
 
@@ -245,7 +245,7 @@ When a slash is detected (validator's shares-to-tokens rate decreased), the vali
 - Excluded from weight calculations
 - Excluded from rebalancing operations
 
-Sources: [x/stakeibc/keeper/lsm\_liquid\_stake.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go) [x/stakeibc/keeper/icq\_callbacks.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/icq_callbacks.go) [x/stakeibc/keeper/validator.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/validator.go)
+Sources: [x/stakeibc/keeper/lsm\_liquid\_stake.go](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/lsm_liquid_stake.go) [x/stakeibc/keeper/icq\_callbacks.go](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/icq_callbacks.go) [x/stakeibc/keeper/validator.go](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/validator.go)
 
 ---
 
@@ -253,17 +253,17 @@ Sources: [x/stakeibc/keeper/lsm\_liquid\_stake.go](https://github.com/moonyandfr
 
 | Function | Location | Purpose |
 | --- | --- | --- |
-| `AddValidators()` | [x/stakeibc/keeper/msg\_server.go87-107](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L87-L107) | Message handler for adding new validators |
-| `DeleteValidator()` | [x/stakeibc/keeper/msg\_server.go109-118](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L109-L118) | Message handler for removing validators |
-| `ChangeValidatorWeight()` | [x/stakeibc/keeper/msg\_server.go120-152](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L120-L152) | Message handler for updating validator weights |
-| `RebalanceValidators()` | [x/stakeibc/keeper/msg\_server.go154-162](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L154-L162) | Message handler for manual rebalancing |
-| `RebalanceAllHostZones()` | [x/stakeibc/keeper/rebalance.go33-59](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/rebalance.go#L33-L59) | Automatic rebalancing called from epoch hook |
-| `GetTargetValAmtsForHostZone()` | [x/stakeibc/keeper/host\_zone.go231-281](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L231-L281) | Calculates target delegations based on weights |
-| `GetValidatorDelegationDifferences()` | [x/stakeibc/keeper/rebalance.go219-267](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/rebalance.go#L219-L267) | Computes delegation deltas for rebalancing |
-| `GetRebalanceICAMessages()` | [x/stakeibc/keeper/rebalance.go130-214](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/rebalance.go#L130-L214) | Builds redelegation messages |
-| `CheckValidatorWeightsBelowCap()` | [x/stakeibc/keeper/validator.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/validator.go) | Enforces 10% weight cap |
-| `AddValidatorToHostZone()` | [x/stakeibc/keeper/validator.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/validator.go) | Core logic for adding a validator |
-| `RemoveValidatorFromHostZone()` | [x/stakeibc/keeper/validator.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/validator.go) | Core logic for removing a validator |
+| `AddValidators()` | [x/stakeibc/keeper/msg\_server.go87-107](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L87-L107) | Message handler for adding new validators |
+| `DeleteValidator()` | [x/stakeibc/keeper/msg\_server.go109-118](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L109-L118) | Message handler for removing validators |
+| `ChangeValidatorWeight()` | [x/stakeibc/keeper/msg\_server.go120-152](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L120-L152) | Message handler for updating validator weights |
+| `RebalanceValidators()` | [x/stakeibc/keeper/msg\_server.go154-162](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L154-L162) | Message handler for manual rebalancing |
+| `RebalanceAllHostZones()` | [x/stakeibc/keeper/rebalance.go33-59](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/rebalance.go#L33-L59) | Automatic rebalancing called from epoch hook |
+| `GetTargetValAmtsForHostZone()` | [x/stakeibc/keeper/host\_zone.go231-281](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L231-L281) | Calculates target delegations based on weights |
+| `GetValidatorDelegationDifferences()` | [x/stakeibc/keeper/rebalance.go219-267](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/rebalance.go#L219-L267) | Computes delegation deltas for rebalancing |
+| `GetRebalanceICAMessages()` | [x/stakeibc/keeper/rebalance.go130-214](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/rebalance.go#L130-L214) | Builds redelegation messages |
+| `CheckValidatorWeightsBelowCap()` | [x/stakeibc/keeper/validator.go](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/validator.go) | Enforces 10% weight cap |
+| `AddValidatorToHostZone()` | [x/stakeibc/keeper/validator.go](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/validator.go) | Core logic for adding a validator |
+| `RemoveValidatorFromHostZone()` | [x/stakeibc/keeper/validator.go](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/validator.go) | Core logic for removing a validator |
 
 ---
 
@@ -286,4 +286,4 @@ strided tx stakeibc delete-validator [host-zone] [address] --from admin
 strided tx stakeibc rebalance-validators [host-zone] [num-rebalance] --from admin
 ```
 
-Sources: [x/stakeibc/client/cli/tx.go32-62](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L32-L62) [x/stakeibc/client/cli/tx.go329-502](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L329-L502)
+Sources: [x/stakeibc/client/cli/tx.go32-62](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L32-L62) [x/stakeibc/client/cli/tx.go329-502](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L329-L502)

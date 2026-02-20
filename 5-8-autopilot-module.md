@@ -21,7 +21,7 @@ The Autopilot module intercepts IBC transfer packets that contain specially form
 | **Redeem Stake** | Accept stTokens via IBC transfer and automatically initiate redemption |
 | **Error Handling** | Refund tokens to sender when autopilot operations fail |
 
-Sources: [dockernet/tests/integration\_tests.bats257-335](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L257-L335) [README.md109-121](https://github.com/moonyandfriends/stride/blob/fec6f9e4/README.md#L109-L121)
+Sources: [dockernet/tests/integration\_tests.bats257-335](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L257-L335) [README.md109-121](https://github.com/Stride-Labs/stride/blob/fec6f9e4/README.md#L109-L121)
 
 ---
 
@@ -35,7 +35,7 @@ Sources: [dockernet/tests/integration\_tests.bats257-335](https://github.com/moo
 
 The diagram shows how a user initiates an IBC transfer with a JSON memo, which triggers the Autopilot module to automatically invoke StakeIBC operations and optionally transfer the resulting tokens back to the host chain.
 
-Sources: [dockernet/tests/integration\_tests.bats257-335](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L257-L335)
+Sources: [dockernet/tests/integration\_tests.bats257-335](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L257-L335)
 
 ---
 
@@ -61,7 +61,7 @@ Sources: [dockernet/tests/integration\_tests.bats257-335](https://github.com/moo
 
 **Result**: User receives stTokens on Stride at the `receiver` address.
 
-Sources: [dockernet/tests/integration\_tests.bats258](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L258-L258)
+Sources: [dockernet/tests/integration\_tests.bats258](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L258-L258)
 
 ---
 
@@ -87,7 +87,7 @@ Sources: [dockernet/tests/integration\_tests.bats258](https://github.com/moonyan
 
 **Result**: stTokens are minted on Stride and automatically IBC transferred to `ibc_receiver` on the originating chain.
 
-Sources: [dockernet/tests/integration\_tests.bats277](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L277-L277)
+Sources: [dockernet/tests/integration\_tests.bats277](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L277-L277)
 
 ---
 
@@ -113,7 +113,7 @@ Sources: [dockernet/tests/integration\_tests.bats277](https://github.com/moonyan
 
 **Result**: stTokens are burned, redemption record is created, and after the unbonding period completes, native tokens are transferred to `ibc_receiver`.
 
-Sources: [dockernet/tests/integration\_tests.bats304](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L304-L304)
+Sources: [dockernet/tests/integration\_tests.bats304](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L304-L304)
 
 ---
 
@@ -134,7 +134,7 @@ Sources: [dockernet/tests/integration\_tests.bats304](https://github.com/moonyan
 5. **stTokens minted**: StakeIBC mints stTokens at current redemption rate
 6. **User receives stTokens**: stTokens are credited to the `receiver` address
 
-Sources: [dockernet/tests/integration\_tests.bats257-274](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L257-L274)
+Sources: [dockernet/tests/integration\_tests.bats257-274](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L257-L274)
 
 ---
 
@@ -155,7 +155,7 @@ Sources: [dockernet/tests/integration\_tests.bats257-274](https://github.com/moo
 
 This enables users to keep their stTokens on the host chain for use in DeFi applications without manually bridging.
 
-Sources: [dockernet/tests/integration\_tests.bats276-293](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L276-L293)
+Sources: [dockernet/tests/integration\_tests.bats276-293](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L276-L293)
 
 ---
 
@@ -175,7 +175,7 @@ Sources: [dockernet/tests/integration\_tests.bats276-293](https://github.com/moo
 6. **Epoch processing**: During epoch operations, unbonding is initiated via ICA
 7. **Claim after unbonding**: After unbonding period, native tokens are automatically transferred to `ibc_receiver`
 
-Sources: [dockernet/tests/integration\_tests.bats295-335](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L295-L335)
+Sources: [dockernet/tests/integration\_tests.bats295-335](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L295-L335)
 
 ---
 
@@ -195,7 +195,7 @@ invalid_memo='{ "autopilot": { "receiver": "'"$(STRIDE_ADDRESS)"'",
 # Result: stATOM balance is refunded
 ```
 
-Sources: [dockernet/tests/integration\_tests.bats326-334](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L326-L334)
+Sources: [dockernet/tests/integration\_tests.bats326-334](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L326-L334)
 
 ---
 
@@ -216,7 +216,7 @@ Sources: [dockernet/tests/integration\_tests.bats326-334](https://github.com/moo
 | Token Denomination | Must match expected denom for the host zone |
 | Amount | Must be positive and within safety bounds |
 
-Sources: [dockernet/tests/integration\_tests.bats326-334](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L326-L334)
+Sources: [dockernet/tests/integration\_tests.bats326-334](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L326-L334)
 
 ---
 
@@ -235,7 +235,7 @@ The Autopilot module acts as a thin orchestration layer that invokes StakeIBC fu
 
 **Module Interaction**: Autopilot delegates all liquid staking logic to StakeIBC and only handles memo parsing and optional IBC transfers.
 
-Sources: [README.md109-121](https://github.com/moonyandfriends/stride/blob/fec6f9e4/README.md#L109-L121)
+Sources: [README.md109-121](https://github.com/Stride-Labs/stride/blob/fec6f9e4/README.md#L109-L121)
 
 ---
 
@@ -247,9 +247,9 @@ The Autopilot module is tested through comprehensive integration tests in the Do
 
 | Test Name | Description | File Location |
 | --- | --- | --- |
-| `autopilot liquid stake` | Basic liquid staking via autopilot memo | [dockernet/tests/integration\_tests.bats257-274](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L257-L274) |
-| `autopilot liquid stake and transfer` | Liquid stake with automatic stToken transfer back | [dockernet/tests/integration\_tests.bats276-293](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L276-L293) |
-| `autopilot redeem stake` | Redemption initiation via autopilot memo | [dockernet/tests/integration\_tests.bats295-335](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L295-L335) |
+| `autopilot liquid stake` | Basic liquid staking via autopilot memo | [dockernet/tests/integration\_tests.bats257-274](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L257-L274) |
+| `autopilot liquid stake and transfer` | Liquid stake with automatic stToken transfer back | [dockernet/tests/integration\_tests.bats276-293](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L276-L293) |
+| `autopilot redeem stake` | Redemption initiation via autopilot memo | [dockernet/tests/integration\_tests.bats295-335](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L295-L335) |
 
 ### Test Assertions
 
@@ -272,7 +272,7 @@ The Autopilot module is tested through comprehensive integration tests in the Do
 - Tests invalid address rejection and refund mechanism
 - Verifies multiple redemptions are aggregated into single record
 
-Sources: [dockernet/tests/integration\_tests.bats257-335](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L257-L335)
+Sources: [dockernet/tests/integration\_tests.bats257-335](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L257-L335)
 
 ---
 
@@ -291,7 +291,7 @@ Autopilot operations rely on properly configured IBC channels between Stride and
 | OSMO | channel-2 | channel-0 |
 | STARS | channel-3 | channel-0 |
 
-Sources: [dockernet/config.sh33-40](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/config.sh#L33-L40) [dockernet/tests/integration\_tests.bats30-34](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L30-L34)
+Sources: [dockernet/config.sh33-40](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/config.sh#L33-L40) [dockernet/tests/integration\_tests.bats30-34](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L30-L34)
 
 ---
 
@@ -312,7 +312,7 @@ To avoid epoch boundary issues during testing, the integration tests use `AVOID_
 AVOID_EPOCH_BOUNDARY day 25
 ```
 
-Sources: [dockernet/config.sh123-135](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/config.sh#L123-L135) [dockernet/tests/integration\_tests.bats299](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L299-L299)
+Sources: [dockernet/config.sh123-135](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/config.sh#L123-L135) [dockernet/tests/integration\_tests.bats299](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L299-L299)
 
 ---
 
@@ -339,7 +339,7 @@ Sources: [dockernet/config.sh123-135](https://github.com/moonyandfriends/stride/
 
 **User Perspective**: From the user's perspective, they send a single IBC transfer transaction from their wallet and automatically receive stTokens or initiate redemption without any additional steps.
 
-Sources: [README.md109-121](https://github.com/moonyandfriends/stride/blob/fec6f9e4/README.md#L109-L121)
+Sources: [README.md109-121](https://github.com/Stride-Labs/stride/blob/fec6f9e4/README.md#L109-L121)
 
 ---
 
@@ -356,7 +356,7 @@ Sources: [README.md109-121](https://github.com/moonyandfriends/stride/blob/fec6f
 - **Composability**: Works seamlessly with existing StakeIBC and IBC modules
 - **Error Resilience**: Failed operations result in token refunds to maintain user funds safety
 
-Sources: [README.md3-12](https://github.com/moonyandfriends/stride/blob/fec6f9e4/README.md#L3-L12) High-level architecture diagrams
+Sources: [README.md3-12](https://github.com/Stride-Labs/stride/blob/fec6f9e4/README.md#L3-L12) High-level architecture diagrams
 
 ---
 

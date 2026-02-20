@@ -25,7 +25,7 @@ The major version number is embedded in all Go import paths throughout the codeb
 - Minor version: 1 digit
 - Patch version: 1 digit
 
-**Sources:** [scripts/version.sh5](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh#L5-L5) [scripts/changelog.sh5](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh#L5-L5)
+**Sources:** [scripts/version.sh5](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh#L5-L5) [scripts/changelog.sh5](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh#L5-L5)
 
 ---
 
@@ -37,7 +37,7 @@ The major version number is embedded in all Go import paths throughout the codeb
 
 **Diagram: Automated Version Update Workflow**
 
-**Sources:** [.github/workflows/version.yml](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/version.yml) [scripts/version.sh](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh)
+**Sources:** [.github/workflows/version.yml](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/version.yml) [scripts/version.sh](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh)
 
 ---
 
@@ -53,7 +53,7 @@ The script validates input parameters to ensure they match the expected format:
 VERSION_REGEX='v[0-9]{1,2}$'  # Must be v{major} format
 ```
 
-[scripts/version.sh5-27](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh#L5-L27)
+[scripts/version.sh5-27](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh#L5-L27)
 
 ### 2. Package Name Updates
 
@@ -77,7 +77,7 @@ done
 - `go.mod`
 - `scripts/protocgen.sh`
 
-[scripts/version.sh34-50](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh#L34-L50)
+[scripts/version.sh34-50](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh#L34-L50)
 
 ### 3. Protobuf Regeneration
 
@@ -87,9 +87,9 @@ After updating import paths, the script regenerates all protobuf files to ensure
 make proto-all
 ```
 
-[scripts/version.sh57-62](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh#L57-L62)
+[scripts/version.sh57-62](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh#L57-L62)
 
-**Sources:** [scripts/version.sh1-64](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh#L1-L64)
+**Sources:** [scripts/version.sh1-64](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh#L1-L64)
 
 ---
 
@@ -103,7 +103,7 @@ The changelog system automatically categorizes changes as **on-chain** or **off-
 
 **Diagram: Changelog Generation Flow**
 
-**Sources:** [scripts/changelog.sh](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh) [.github/workflows/changelog.yml](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/changelog.yml)
+**Sources:** [scripts/changelog.sh](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh) [.github/workflows/changelog.yml](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/changelog.yml)
 
 ---
 
@@ -135,29 +135,29 @@ TEST_FILES='.*_test\.go$'
 - CI/CD configuration files
 - Integration test files
 
-[scripts/changelog.sh30-62](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh#L30-L62)
+[scripts/changelog.sh30-62](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh#L30-L62)
 
 ### Changelog Format
 
 Each commit is formatted with its PR link:
 
 ```
-## <FileRef file-url="https://github.com/moonyandfriends/stride/blob/fec6f9e4/v31.0.0" undefined  file-path="v31.0.0">Hii</FileRef> - 2025-12-17
+## <FileRef file-url="https://github.com/Stride-Labs/stride/blob/fec6f9e4/v31.0.0" undefined  file-path="v31.0.0">Hii</FileRef> - 2025-12-17
 
 ### On-Chain changes
 
-1. Updated celestia unbonding period in staketia (<FileRef file-url="https://github.com/moonyandfriends/stride/blob/fec6f9e4/#1473" undefined  file-path="#1473">Hii</FileRef>)
+1. Updated celestia unbonding period in staketia (<FileRef file-url="https://github.com/Stride-Labs/stride/blob/fec6f9e4/#1473" undefined  file-path="#1473">Hii</FileRef>)
 
 ### Off-Chain changes
 
-1. Localstride v2 (<FileRef file-url="https://github.com/moonyandfriends/stride/blob/fec6f9e4/#1463" undefined  file-path="#1463">Hii</FileRef>)
+1. Localstride v2 (<FileRef file-url="https://github.com/Stride-Labs/stride/blob/fec6f9e4/#1463" undefined  file-path="#1463">Hii</FileRef>)
 ```
 
 The script extracts PR numbers from commit titles and converts them to hyperlinks automatically.
 
-[scripts/changelog.sh78-109](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh#L78-L109)
+[scripts/changelog.sh78-109](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh#L78-L109)
 
-**Sources:** [scripts/changelog.sh44-109](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh#L44-L109) [CHANGELOG.md1-43](https://github.com/moonyandfriends/stride/blob/fec6f9e4/CHANGELOG.md#L1-L43)
+**Sources:** [scripts/changelog.sh44-109](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh#L44-L109) [CHANGELOG.md1-43](https://github.com/Stride-Labs/stride/blob/fec6f9e4/CHANGELOG.md#L1-L43)
 
 ---
 
@@ -181,7 +181,7 @@ The version workflow automates the import path update process:
 - **Branch Name:** `actions/update-stride-version-${new_version}`
 - **PR Title:** `"${NEW_VERSION} Import Paths"`
 
-[.github/workflows/version.yml1-91](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/version.yml#L1-L91)
+[.github/workflows/version.yml1-91](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/version.yml#L1-L91)
 
 ### Changelog Update Workflow
 
@@ -195,7 +195,7 @@ The changelog workflow automates changelog generation:
 - **Branch Name:** `actions/changelog-version-${new_major_version}`
 - **PR Title:** `"${NEW_MAJOR_VERSION} Changelog"`
 
-[.github/workflows/changelog.yml1-101](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/changelog.yml#L1-L101)
+[.github/workflows/changelog.yml1-101](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/changelog.yml#L1-L101)
 
 ### Authentication Token
 
@@ -209,9 +209,9 @@ Both workflows require a Personal Access Token (`GH_ACTIONS_PAT`) with repositor
     echo "The token can be found in the 'dev-stride' account..."
 ```
 
-[.github/workflows/version.yml52-71](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/version.yml#L52-L71) [.github/workflows/changelog.yml62-81](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/changelog.yml#L62-L81)
+[.github/workflows/version.yml52-71](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/version.yml#L52-L71) [.github/workflows/changelog.yml62-81](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/changelog.yml#L62-L81)
 
-**Sources:** [.github/workflows/version.yml](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/version.yml) [.github/workflows/changelog.yml](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/changelog.yml)
+**Sources:** [.github/workflows/version.yml](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/version.yml) [.github/workflows/changelog.yml](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/changelog.yml)
 
 ---
 
@@ -225,7 +225,7 @@ Version management is the first step in the release process, followed by upgrade
 
 **Diagram: Version Management in Release Cycle**
 
-**Sources:** [.github/workflows/version.yml](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/version.yml) [.github/workflows/changelog.yml](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/changelog.yml) [app/upgrades/v25/upgrades.go1-89](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L1-L89)
+**Sources:** [.github/workflows/version.yml](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/version.yml) [.github/workflows/changelog.yml](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/changelog.yml) [app/upgrades/v25/upgrades.go1-89](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L1-L89)
 
 ---
 
@@ -248,11 +248,11 @@ var (
 )
 ```
 
-[app/upgrades/v25/upgrades.go23](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L23-L23) [app/upgrades/v24/upgrades.go18](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v24/upgrades.go#L18-L18)
+[app/upgrades/v25/upgrades.go23](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L23-L23) [app/upgrades/v24/upgrades.go18](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v24/upgrades.go#L18-L18)
 
 **Patch releases** (e.g., v26.0.1, v26.0.2) typically do not require on-chain upgrades and are handled through binary updates without governance proposals.
 
-**Sources:** [app/upgrades/v25/upgrades.go23](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L23-L23) [app/upgrades/v24/upgrades.go18](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v24/upgrades.go#L18-L18) [CHANGELOG.md106-118](https://github.com/moonyandfriends/stride/blob/fec6f9e4/CHANGELOG.md#L106-L118)
+**Sources:** [app/upgrades/v25/upgrades.go23](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L23-L23) [app/upgrades/v24/upgrades.go18](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v24/upgrades.go#L18-L18) [CHANGELOG.md106-118](https://github.com/Stride-Labs/stride/blob/fec6f9e4/CHANGELOG.md#L106-L118)
 
 ---
 
@@ -274,9 +274,9 @@ sed -i -e "/$MAIN_CHANGELOG_INSERT_STATEMENT/r $TEMP_MAIN_CHANGELOG" $MAIN_CHANG
 
 This ensures new versions are always added at the top of the changelog, maintaining reverse chronological order.
 
-[scripts/changelog.sh42-113](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh#L42-L113) [CHANGELOG.md43](https://github.com/moonyandfriends/stride/blob/fec6f9e4/CHANGELOG.md#L43-L43)
+[scripts/changelog.sh42-113](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh#L42-L113) [CHANGELOG.md43](https://github.com/Stride-Labs/stride/blob/fec6f9e4/CHANGELOG.md#L43-L43)
 
-**Sources:** [scripts/changelog.sh42-113](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh#L42-L113) [CHANGELOG.md43](https://github.com/moonyandfriends/stride/blob/fec6f9e4/CHANGELOG.md#L43-L43)
+**Sources:** [scripts/changelog.sh42-113](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh#L42-L113) [CHANGELOG.md43](https://github.com/Stride-Labs/stride/blob/fec6f9e4/CHANGELOG.md#L43-L43)
 
 ---
 
@@ -294,7 +294,7 @@ VERSION_REGEX='v[0-9]{1,2}$'
 VERSION_REGEX='v[0-9]{1,2}\.[0-9]{1}\.[0-9]{1}$'
 ```
 
-[scripts/version.sh5-27](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh#L5-L27) [scripts/changelog.sh5-26](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh#L5-L26)
+[scripts/version.sh5-27](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh#L5-L27) [scripts/changelog.sh5-26](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh#L5-L26)
 
 ### Working Directory Check
 
@@ -307,9 +307,9 @@ if [ "$(basename "$PWD")" != "stride" ]; then
 fi
 ```
 
-[scripts/version.sh29-32](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh#L29-L32)
+[scripts/version.sh29-32](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh#L29-L32)
 
-**Sources:** [scripts/version.sh5-32](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh#L5-L32) [scripts/changelog.sh5-26](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh#L5-L26)
+**Sources:** [scripts/version.sh5-32](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh#L5-L32) [scripts/changelog.sh5-26](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh#L5-L26)
 
 ---
 
@@ -333,9 +333,9 @@ rm -f $TEMP_ON_CHAIN_CHANGELOG
 rm -f $TEMP_OFF_CHAIN_CHANGELOG
 ```
 
-[scripts/changelog.sh36-119](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh#L36-L119)
+[scripts/changelog.sh36-119](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh#L36-L119)
 
-**Sources:** [scripts/changelog.sh36-119](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh#L36-L119)
+**Sources:** [scripts/changelog.sh36-119](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh#L36-L119)
 
 ---
 
@@ -355,9 +355,9 @@ The changelog file contains the complete version history:
 
 Patch releases (e.g., v26.0.1, v26.0.2, v26.0.3) contain bug fixes and off-chain improvements that don't require governance proposals.
 
-[CHANGELOG.md45-163](https://github.com/moonyandfriends/stride/blob/fec6f9e4/CHANGELOG.md#L45-L163)
+[CHANGELOG.md45-163](https://github.com/Stride-Labs/stride/blob/fec6f9e4/CHANGELOG.md#L45-L163)
 
-**Sources:** [CHANGELOG.md45-163](https://github.com/moonyandfriends/stride/blob/fec6f9e4/CHANGELOG.md#L45-L163)
+**Sources:** [CHANGELOG.md45-163](https://github.com/Stride-Labs/stride/blob/fec6f9e4/CHANGELOG.md#L45-L163)
 
 ---
 
@@ -403,7 +403,7 @@ git add CHANGELOG.md
 git commit -m "updated changelog"
 ```
 
-**Sources:** [scripts/version.sh8-15](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh#L8-L15) [scripts/changelog.sh8-15](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh#L8-L15)
+**Sources:** [scripts/version.sh8-15](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh#L8-L15) [scripts/changelog.sh8-15](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh#L8-L15)
 
 ---
 
@@ -423,9 +423,9 @@ This Make target executes `scripts/protocgen.sh`, which:
 
 The `protocgen.sh` script is also updated by the version script to reference the new import path.
 
-[scripts/version.sh49](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh#L49-L49) [scripts/version.sh57-62](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh#L57-L62)
+[scripts/version.sh49](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh#L49-L49) [scripts/version.sh57-62](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh#L57-L62)
 
-**Sources:** [scripts/version.sh49](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh#L49-L49) [scripts/version.sh57-62](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh#L57-L62)
+**Sources:** [scripts/version.sh49](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh#L49-L49) [scripts/version.sh57-62](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh#L57-L62)
 
 ---
 
@@ -445,4 +445,4 @@ The `protocgen.sh` script is also updated by the version script to reference the
 3. **Check PR links** - Ensure all PR numbers are properly extracted and linked
 4. **Manual adjustments** - Add context or group related changes if needed
 
-**Sources:** [scripts/version.sh](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh) [scripts/changelog.sh](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh) [.github/workflows/version.yml](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/version.yml) [.github/workflows/changelog.yml](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/changelog.yml)
+**Sources:** [scripts/version.sh](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh) [scripts/changelog.sh](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh) [.github/workflows/version.yml](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/version.yml) [.github/workflows/changelog.yml](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/changelog.yml)

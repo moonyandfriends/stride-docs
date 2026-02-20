@@ -16,7 +16,7 @@ Liquid staking on Stride allows users to stake native tokens from Cosmos chains 
 
 The core value proposition is that users earn staking rewards while maintaining liquidity through tradeable stTokens.
 
-**Sources:** [x/stakeibc/keeper/msg\_server.go211-307](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L211-L307) [proto/stride/stakeibc/tx.proto78-94](https://github.com/moonyandfriends/stride/blob/fec6f9e4/proto/stride/stakeibc/tx.proto#L78-L94)
+**Sources:** [x/stakeibc/keeper/msg\_server.go211-307](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L211-L307) [proto/stride/stakeibc/tx.proto78-94](https://github.com/Stride-Labs/stride/blob/fec6f9e4/proto/stride/stakeibc/tx.proto#L78-L94)
 
 ---
 
@@ -58,7 +58,7 @@ Host zones represent external Cosmos chains where native tokens are staked. Each
 - **Validator set**: List of validators with weights and delegations
 - **Safety bounds**: Min/max redemption rate limits
 
-**Sources:** [proto/stride/stakeibc/host\_zone.proto25-146](https://github.com/moonyandfriends/stride/blob/fec6f9e4/proto/stride/stakeibc/host_zone.proto#L25-L146) [x/stakeibc/types/host\_zone.pb.go71-154](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/host_zone.pb.go#L71-L154)
+**Sources:** [proto/stride/stakeibc/host\_zone.proto25-146](https://github.com/Stride-Labs/stride/blob/fec6f9e4/proto/stride/stakeibc/host_zone.proto#L25-L146) [x/stakeibc/types/host\_zone.pb.go71-154](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/host_zone.pb.go#L71-L154)
 
 ---
 
@@ -82,7 +82,7 @@ Host zones represent external Cosmos chains where native tokens are staked. Each
 
 - `st_token`: The minted stToken coin (denom + amount)
 
-**Sources:** [proto/stride/stakeibc/tx.proto78-94](https://github.com/moonyandfriends/stride/blob/fec6f9e4/proto/stride/stakeibc/tx.proto#L78-L94) [x/stakeibc/keeper/msg\_server.go222-307](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L222-L307)
+**Sources:** [proto/stride/stakeibc/tx.proto78-94](https://github.com/Stride-Labs/stride/blob/fec6f9e4/proto/stride/stakeibc/tx.proto#L78-L94) [x/stakeibc/keeper/msg\_server.go222-307](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L222-L307)
 
 ### Calculation Example
 
@@ -99,7 +99,7 @@ stTokens_minted = 1000 / 1.15 = 869.565 stATOM (rounded down)
 
 The user receives 869 stATOM, which represents claim to 1000 ATOM worth of staked value.
 
-**Sources:** [x/stakeibc/keeper/msg\_server.go276-280](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L276-L280)
+**Sources:** [x/stakeibc/keeper/msg\_server.go276-280](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L276-L280)
 
 ---
 
@@ -126,7 +126,7 @@ native_tokens = 869 * 1.15 = 999.35 ATOM (rounded down to 999)
 
 The user will receive 999 ATOM after the unbonding period completes.
 
-**Sources:** [x/stakeibc/client/cli/tx.go223-258](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L223-L258) [proto/stride/stakeibc/tx.proto123-135](https://github.com/moonyandfriends/stride/blob/fec6f9e4/proto/stride/stakeibc/tx.proto#L123-L135)
+**Sources:** [x/stakeibc/client/cli/tx.go223-258](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L223-L258) [proto/stride/stakeibc/tx.proto123-135](https://github.com/Stride-Labs/stride/blob/fec6f9e4/proto/stride/stakeibc/tx.proto#L123-L135)
 
 ---
 
@@ -157,7 +157,7 @@ The following operations run on `STRIDE_EPOCH` boundaries, controlled by interva
 - `delegationInterval`: 1 (every STRIDE\_EPOCH)
 - `reinvestInterval`: 1 (every STRIDE\_EPOCH)
 
-**Sources:** [x/stakeibc/keeper/hooks.go18-99](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L18-L99)
+**Sources:** [x/stakeibc/keeper/hooks.go18-99](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L18-L99)
 
 ### DAY\_EPOCH Operations
 
@@ -165,7 +165,7 @@ The following operations run on `STRIDE_EPOCH` boundaries, controlled by interva
 <svg xmlns="http://www.w3.org/2000/svg" id="mermaid-yoxkzv69rtl" aria-roledescription="flowchart-v2" class="flowchart" style="font-family:ui-sans-serif,-apple-system,system-ui,Segoe UI,Helvetica;font-size:16px;fill:#333;max-width:100%;touch-action:none;user-select:none;cursor:grab;min-height:fit-content;max-height:100%"><style>@keyframes edge-animation-frame{0%{stroke-dashoffset:0}}@keyframes dash{to{stroke-dashoffset:0}}#mermaid-yoxkzv69rtl .edge-thickness-normal{stroke-width:1px}#mermaid-yoxkzv69rtl .edge-pattern-solid{stroke-dasharray:0}#mermaid-yoxkzv69rtl .marker{fill:#999;stroke:#999}#mermaid-yoxkzv69rtl .marker.cross{stroke:#999}#mermaid-yoxkzv69rtl .label,#mermaid-yoxkzv69rtl svg{font-family:ui-sans-serif,-apple-system,system-ui,Segoe UI,Helvetica}#mermaid-yoxkzv69rtl svg{font-size:16px}#mermaid-yoxkzv69rtl .label{color:#333}#mermaid-yoxkzv69rtl .node circle,#mermaid-yoxkzv69rtl .node path,#mermaid-yoxkzv69rtl .node rect{fill:#fff;stroke:#ddd;stroke-width:1px}#mermaid-yoxkzv69rtl .node .label{text-align:center}#mermaid-yoxkzv69rtl .flowchart-link{stroke:#999;fill:none}#mermaid-yoxkzv69rtl :root{--mermaid-font-family:&quot;trebuchet ms&quot;,verdana,arial,sans-serif}</style><marker id="mermaid-yoxkzv69rtl_flowchart-v2-pointEnd" class="marker flowchart-v2" orient="auto"><path d="m0 0 10 5-10 5z" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-yoxkzv69rtl_flowchart-v2-pointStart" class="marker flowchart-v2" orient="auto"><path d="m0 5 10 5V0z" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-yoxkzv69rtl_flowchart-v2-circleEnd" class="marker flowchart-v2" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-yoxkzv69rtl_flowchart-v2-circleStart" class="marker flowchart-v2" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-yoxkzv69rtl_flowchart-v2-crossEnd" class="marker cross flowchart-v2" orient="auto"><path d="m1 1 9 9m0-9-9 9" class="arrowMarkerPath" style="stroke-width:2;stroke-dasharray:1,0"/></marker><marker id="mermaid-yoxkzv69rtl_flowchart-v2-crossStart" class="marker cross flowchart-v2" orient="auto"><path d="m1 1 9 9m0-9-9 9" class="arrowMarkerPath" style="stroke-width:2;stroke-dasharray:1,0"/></marker><g class="root"><g class="edgePaths"><path id="L_DayEpochStart_InitiateUnbonding_0" marker-end="url(#mermaid-yoxkzv69rtl_flowchart-v2-pointEnd)" d="M215.406 47h46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_DayEpochStart_InitiateUnbonding_0" data-points="W3sieCI6MjE1LjQwNjI1LCJ5Ijo0N30seyJ4IjoyNDAuNDA2MjUsInkiOjQ3fSx7IngiOjI2NS40MDYyNSwieSI6NDd9XQ=="/><path id="L_InitiateUnbonding_CleanupRecords_0" marker-end="url(#mermaid-yoxkzv69rtl_flowchart-v2-pointEnd)" d="M562.219 47h46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_InitiateUnbonding_CleanupRecords_0" data-points="W3sieCI6NTYyLjIxODc1LCJ5Ijo0N30seyJ4Ijo1ODcuMjE4NzUsInkiOjQ3fSx7IngiOjYxMi4yMTg3NSwieSI6NDd9XQ=="/><path id="L_CleanupRecords_CreateRecord_0" marker-end="url(#mermaid-yoxkzv69rtl_flowchart-v2-pointEnd)" d="M928.297 47h46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_CleanupRecords_CreateRecord_0" data-points="W3sieCI6OTI4LjI5Njg3NSwieSI6NDd9LHsieCI6OTUzLjI5Njg3NSwieSI6NDd9LHsieCI6OTc4LjI5Njg3NSwieSI6NDd9XQ=="/></g><g class="nodes"><g id="flowchart-DayEpochStart-0" class="node default"><path d="M8 20h207.406v54H8z" class="basic label-container"/><rect class="label" transform="translate(38 35)"/></g><g id="flowchart-InitiateUnbonding-1" class="node default"><path d="M265.407 8h296.812v78H265.406z" class="basic label-container"/><rect class="label" transform="translate(295.406 23)"/></g><g id="flowchart-CleanupRecords-2" class="node default"><path d="M612.219 8h316.078v78H612.219z" class="basic label-container"/><rect class="label" transform="translate(642.219 23)"/></g><g id="flowchart-CreateRecord-3" class="node default"><path d="M978.297 8h296.547v78H978.297z" class="basic label-container"/><rect class="label" transform="translate(1008.297 23)"/></g></g></g></svg>
 </div>
 
-**Sources:** [x/stakeibc/keeper/hooks.go28-36](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L28-L36)
+**Sources:** [x/stakeibc/keeper/hooks.go28-36](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L28-L36)
 
 ---
 
@@ -210,7 +210,7 @@ type HostZone struct {
 }
 ```
 
-**Sources:** [proto/stride/stakeibc/host\_zone.proto25-146](https://github.com/moonyandfriends/stride/blob/fec6f9e4/proto/stride/stakeibc/host_zone.proto#L25-L146) [x/stakeibc/types/host\_zone.pb.go71-154](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/host_zone.pb.go#L71-L154)
+**Sources:** [proto/stride/stakeibc/host\_zone.proto25-146](https://github.com/Stride-Labs/stride/blob/fec6f9e4/proto/stride/stakeibc/host_zone.proto#L25-L146) [x/stakeibc/types/host\_zone.pb.go71-154](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/host_zone.pb.go#L71-L154)
 
 ### DepositRecord
 
@@ -235,7 +235,7 @@ type DepositRecord struct {
 3. Transferred to host zone via `TransferExistingDepositsToHostZones()`
 4. Delegated via `StakeExistingDepositsOnHostZones()`
 
-**Sources:** [x/stakeibc/keeper/hooks.go49-69](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L49-L69)
+**Sources:** [x/stakeibc/keeper/hooks.go49-69](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L49-L69)
 
 ### EpochUnbondingRecord
 
@@ -263,7 +263,7 @@ type HostZoneUnbonding struct {
 3. Unbonding initiated at next `DAY_EPOCH`
 4. Status transitions: `UNBONDING_QUEUE` → `UNBONDING_IN_PROGRESS` → `EXIT_TRANSFER_QUEUE` → `EXIT_TRANSFER_IN_PROGRESS` → `CLAIMABLE`
 
-**Sources:** [x/records/keeper/epoch\_unbonding\_record.go1-161](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/records/keeper/epoch_unbonding_record.go#L1-L161)
+**Sources:** [x/records/keeper/epoch\_unbonding\_record.go1-161](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/records/keeper/epoch_unbonding_record.go#L1-L161)
 
 ### UserRedemptionRecord
 
@@ -281,7 +281,7 @@ type UserRedemptionRecord struct {
 }
 ```
 
-**Sources:** Referenced in [x/records/keeper/epoch\_unbonding\_record.go88-100](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/records/keeper/epoch_unbonding_record.go#L88-L100)
+**Sources:** Referenced in [x/records/keeper/epoch\_unbonding\_record.go88-100](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/records/keeper/epoch_unbonding_record.go#L88-L100)
 
 ---
 
@@ -305,7 +305,7 @@ MinRedemptionRate (governance)
 - Outer bounds are set by governance and cannot be exceeded
 - Inner bounds are adjustable by admin for operational flexibility
 
-**Sources:** [proto/stride/stakeibc/host\_zone.proto99-126](https://github.com/moonyandfriends/stride/blob/fec6f9e4/proto/stride/stakeibc/host_zone.proto#L99-L126) [x/stakeibc/keeper/msg\_server.go246-250](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L246-L250)
+**Sources:** [proto/stride/stakeibc/host\_zone.proto99-126](https://github.com/Stride-Labs/stride/blob/fec6f9e4/proto/stride/stakeibc/host_zone.proto#L99-L126) [x/stakeibc/keeper/msg\_server.go246-250](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L246-L250)
 
 ### Host Zone Halting
 
@@ -320,20 +320,20 @@ A host zone is halted (`Halted = true`) when:
 - Epoch operations skip the halted host zone
 - Prevents further deposits to compromised chain
 
-**Sources:** [x/stakeibc/keeper/msg\_server.go232-234](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L232-L234) [x/stakeibc/keeper/msg\_server.go67-84](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L67-L84)
+**Sources:** [x/stakeibc/keeper/msg\_server.go232-234](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L232-L234) [x/stakeibc/keeper/msg\_server.go67-84](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L67-L84)
 
 ### Validation Checks in LiquidStake
 
 Before minting stTokens, the handler validates:
 
-1. **Host zone exists and not halted**: [x/stakeibc/keeper/msg\_server.go226-234](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L226-L234)
-2. **Valid addresses**: [x/stakeibc/keeper/msg\_server.go237-244](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L237-L244)
-3. **Redemption rate within bounds**: [x/stakeibc/keeper/msg\_server.go246-250](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L246-L250)
-4. **Epoch tracker exists**: [x/stakeibc/keeper/msg\_server.go253-256](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L253-L256)
-5. **Deposit record exists**: [x/stakeibc/keeper/msg\_server.go257-260](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L257-L260)
-6. **Valid IBC token**: [x/stakeibc/keeper/msg\_server.go263-267](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L263-L267)
-7. **Sufficient user balance**: [x/stakeibc/keeper/msg\_server.go270-273](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L270-L273)
-8. **Non-zero stTokens minted**: [x/stakeibc/keeper/msg\_server.go277-280](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L277-L280)
+1. **Host zone exists and not halted**: [x/stakeibc/keeper/msg\_server.go226-234](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L226-L234)
+2. **Valid addresses**: [x/stakeibc/keeper/msg\_server.go237-244](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L237-L244)
+3. **Redemption rate within bounds**: [x/stakeibc/keeper/msg\_server.go246-250](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L246-L250)
+4. **Epoch tracker exists**: [x/stakeibc/keeper/msg\_server.go253-256](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L253-L256)
+5. **Deposit record exists**: [x/stakeibc/keeper/msg\_server.go257-260](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L257-L260)
+6. **Valid IBC token**: [x/stakeibc/keeper/msg\_server.go263-267](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L263-L267)
+7. **Sufficient user balance**: [x/stakeibc/keeper/msg\_server.go270-273](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L270-L273)
+8. **Non-zero stTokens minted**: [x/stakeibc/keeper/msg\_server.go277-280](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L277-L280)
 
 ---
 
@@ -354,4 +354,4 @@ The architecture relies on:
 
 For detailed implementation flows, see [Liquid Staking Flow](/5-1-liquid-staking-flow). For cross-chain communication details, see [Interchain Accounts](/3-5-interchain-accounts-ica) and [Interchain Queries](/3-6-interchain-queries-icq).
 
-**Sources:** [x/stakeibc/keeper/msg\_server.go211-307](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L211-L307) [x/stakeibc/keeper/hooks.go18-99](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L18-L99) [proto/stride/stakeibc/host\_zone.proto25-146](https://github.com/moonyandfriends/stride/blob/fec6f9e4/proto/stride/stakeibc/host_zone.proto#L25-L146)
+**Sources:** [x/stakeibc/keeper/msg\_server.go211-307](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L211-L307) [x/stakeibc/keeper/hooks.go18-99](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L18-L99) [proto/stride/stakeibc/host\_zone.proto25-146](https://github.com/Stride-Labs/stride/blob/fec6f9e4/proto/stride/stakeibc/host_zone.proto#L25-L146)
