@@ -1,13 +1,5 @@
 # Module Parameters
 
-Relevant source files
-
-- [x/stakeibc/keeper/host\_zone.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go)
-- [x/stakeibc/keeper/keeper.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go)
-- [x/stakeibc/types/errors.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/errors.go)
-- [x/stakeibc/types/params.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/params.go)
-- [x/stakeibc/types/params.pb.go](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/params.pb.go)
-
 This page documents all configurable parameters for the `stakeibc` module. These parameters control timing intervals for epoch-driven operations, safety bounds for redemption rates, timeout values for cross-chain operations, and various operational limits.
 
 For information about how these parameters are used in epoch-triggered operations, see [Epoch-Driven Operations](/5-5-epoch-driven-operations). For details on redemption rate safety bounds, see [Redemption Rates and Safety Bounds](/3-4-redemption-rates-and-safety-bounds).
