@@ -24,7 +24,7 @@ The redemption rate starts at 1.0 when a host zone is first registered and incre
 
 This increasing rate represents the value accrual from staking rewards earned on the host chain.
 
-**Sources:** [x/stakeibc/keeper/keeper.go136-167](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L136-L167) [CHANGELOG.md22-36](https://github.com/Stride-Labs/stride/blob/fec6f9e4/CHANGELOG.md#L22-L36)
+**Sources:** [x/stakeibc/keeper/keeper.go136-167](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L136-L167) [CHANGELOG.md22-36](https://github.com/moonyandfriends/stride/blob/fec6f9e4/CHANGELOG.md#L22-L36)
 
 ---
 
@@ -38,7 +38,7 @@ Stride implements a **two-tier safety bounds system** to protect against redempt
 
 **Outer bounds** provide a wide safety net to catch catastrophic events (e.g., massive slashing). **Inner bounds** provide tighter protection for high-value operations and can be set per host zone for additional safety.
 
-**Sources:** [x/stakeibc/keeper/keeper.go136-167](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L136-L167) [app/upgrades/v25/upgrades.go22-36](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L22-L36)
+**Sources:** [x/stakeibc/keeper/keeper.go136-167](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L136-L167) [app/upgrades/v25/upgrades.go22-36](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L22-L36)
 
 ---
 
@@ -77,7 +77,7 @@ Outer bounds are stored on the `HostZone` struct:
 
 These values can be set during host zone registration or updated via governance proposals and upgrade handlers.
 
-**Sources:** [app/upgrades/v25/upgrades.go123-145](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L123-L145) [app/upgrades/v25/upgrades\_test.go141-185](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades_test.go#L141-L185) [x/stakeibc/types/params.go24-25](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/params.go#L24-L25)
+**Sources:** [app/upgrades/v25/upgrades.go123-145](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L123-L145) [app/upgrades/v25/upgrades\_test.go141-185](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades_test.go#L141-L185) [x/stakeibc/types/params.go24-25](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/params.go#L24-L25)
 
 ---
 
@@ -115,7 +115,7 @@ Inner bounds are stored on the `HostZone` struct:
 
 These fields may be nil if inner bounds are not configured for a host zone.
 
-**Sources:** [app/upgrades/v25/upgrades.go147-166](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L147-L166) [app/upgrades/v25/upgrades\_test.go187-210](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades_test.go#L187-L210) [x/stakeibc/keeper/keeper.go155-167](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L155-L167)
+**Sources:** [app/upgrades/v25/upgrades.go147-166](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L147-L166) [app/upgrades/v25/upgrades\_test.go187-210](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades_test.go#L187-L210) [x/stakeibc/keeper/keeper.go155-167](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L155-L167)
 
 ---
 
@@ -131,7 +131,7 @@ The `Keeper` provides two key functions to retrieve bounds:
 
 #### GetOuterSafetyBounds
 
-Located at [x/stakeibc/keeper/keeper.go136-153](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L136-L153)
+Located at [x/stakeibc/keeper/keeper.go136-153](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L136-L153)
 
 Returns the outer bounds by:
 
@@ -142,7 +142,7 @@ Returns the outer bounds by:
 
 #### GetInnerSafetyBounds
 
-Located at [x/stakeibc/keeper/keeper.go155-167](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L155-L167)
+Located at [x/stakeibc/keeper/keeper.go155-167](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L155-L167)
 
 Returns the inner bounds by:
 
@@ -161,7 +161,7 @@ MinOuterBound ≤ MinInnerBound ≤ RedemptionRate ≤ MaxInnerBound ≤ MaxOute
 
 If this constraint is violated, the error `ErrInvalidBounds` is returned.
 
-**Sources:** [x/stakeibc/keeper/keeper.go136-167](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L136-L167) [x/stakeibc/types/errors.go58](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L58-L58)
+**Sources:** [x/stakeibc/keeper/keeper.go136-167](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L136-L167) [x/stakeibc/types/errors.go58](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L58-L58)
 
 ---
 
@@ -198,7 +198,7 @@ Each host zone can override the default bounds with custom values:
 
 These fields are typically set during upgrade handlers or governance proposals to adjust bounds based on the specific risk profile of each host chain.
 
-**Sources:** [x/stakeibc/types/params.go10-50](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/params.go#L10-L50) [x/stakeibc/types/params.pb.go41-43](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/params.pb.go#L41-L43)
+**Sources:** [x/stakeibc/types/params.go10-50](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/params.go#L10-L50) [x/stakeibc/types/params.pb.go41-43](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/params.pb.go#L41-L43)
 
 ---
 
@@ -216,12 +216,12 @@ Redemption rate bounds are commonly updated during chain upgrades to adapt to ch
 
 The v25 upgrade updated bounds to provide "~3 months of slack" on outer bounds:
 
-1. **Outer bounds update** ([app/upgrades/v25/upgrades.go123-145](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L123-L145)):
+1. **Outer bounds update** ([app/upgrades/v25/upgrades.go123-145](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L123-L145)):
 
    - For each host zone, calculate: `outerMin = RR × (1 - 0.05)` and `outerMax = RR × (1 + adjustment)`
    - Osmosis gets extra 2% buffer: `adjustment = 0.10 + 0.02 = 0.12`
    - Store updated bounds on host zone
-2. **Celestia inner bounds** ([app/upgrades/v25/upgrades.go147-166](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L147-L166)):
+2. **Celestia inner bounds** ([app/upgrades/v25/upgrades.go147-166](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L147-L166)):
 
    - Calculate tight inner bounds: `innerMin = RR × (1 - 0.001)` and `innerMax = RR × (1 + 0.001)`
    - Store inner bounds for additional safety
@@ -236,7 +236,7 @@ The changelog shows multiple bound adjustments:
 
 These adjustments reflect the protocol's evolving understanding of acceptable risk tolerances.
 
-**Sources:** [app/upgrades/v25/upgrades.go22-166](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L22-L166) [app/upgrades/v24/upgrades.go17-156](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v24/upgrades.go#L17-L156) [CHANGELOG.md45-99](https://github.com/Stride-Labs/stride/blob/fec6f9e4/CHANGELOG.md#L45-L99)
+**Sources:** [app/upgrades/v25/upgrades.go22-166](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L22-L166) [app/upgrades/v24/upgrades.go17-156](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v24/upgrades.go#L17-L156) [CHANGELOG.md45-99](https://github.com/moonyandfriends/stride/blob/fec6f9e4/CHANGELOG.md#L45-L99)
 
 ---
 
@@ -266,7 +266,7 @@ When bounds are violated, the host zone may be halted depending on the severity:
 
 When a host zone is halted (`Halted = true`), all liquid staking and redemption operations for that zone are blocked until the issue is resolved and the zone is manually un-halted through governance.
 
-**Sources:** [x/stakeibc/types/errors.go35](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L35-L35) [x/stakeibc/keeper/host\_zone.go44-54](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L44-L54)
+**Sources:** [x/stakeibc/types/errors.go35](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L35-L35) [x/stakeibc/keeper/host\_zone.go44-54](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/host_zone.go#L44-L54)
 
 ---
 
@@ -307,7 +307,7 @@ The redemption rate is periodically updated during the `STRIDE_EPOCH` via the `U
 3. Validates new rate against inner and outer bounds
 4. Updates the rate if valid, otherwise halts the host zone
 
-**Sources:** [x/stakeibc/keeper/keeper.go136-167](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L136-L167) [CHANGELOG.md22-36](https://github.com/Stride-Labs/stride/blob/fec6f9e4/CHANGELOG.md#L22-L36)
+**Sources:** [x/stakeibc/keeper/keeper.go136-167](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L136-L167) [CHANGELOG.md22-36](https://github.com/moonyandfriends/stride/blob/fec6f9e4/CHANGELOG.md#L22-L36)
 
 ---
 
@@ -325,4 +325,4 @@ The redemption rate is periodically updated during the `STRIDE_EPOCH` via the `U
 | **Halting** | Host zone operations blocked when outer bounds violated; requires governance to resume |
 | **Upgrade Updates** | Bounds adjusted during chain upgrades to adapt to protocol maturity |
 
-**Sources:** [x/stakeibc/keeper/keeper.go136-167](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L136-L167) [x/stakeibc/types/params.go24-50](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/params.go#L24-L50) [x/stakeibc/types/errors.go35](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L35-L35) [app/upgrades/v25/upgrades.go22-166](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L22-L166)
+**Sources:** [x/stakeibc/keeper/keeper.go136-167](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/keeper.go#L136-L167) [x/stakeibc/types/params.go24-50](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/params.go#L24-L50) [x/stakeibc/types/errors.go35](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/errors.go#L35-L35) [app/upgrades/v25/upgrades.go22-166](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L22-L166)

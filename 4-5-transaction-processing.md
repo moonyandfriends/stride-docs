@@ -14,7 +14,7 @@ Transactions in Stride follow the standard Cosmos SDK flow: submission → ABCI 
 <svg xmlns="http://www.w3.org/2000/svg" id="mermaid-io2x2j7cpa8" aria-roledescription="flowchart-v2" class="flowchart" style="font-family:ui-sans-serif,-apple-system,system-ui,Segoe UI,Helvetica;font-size:16px;fill:#333;max-width:100%;touch-action:none;user-select:none;cursor:grab;min-height:fit-content;max-height:100%"><style>@keyframes edge-animation-frame{0%{stroke-dashoffset:0}}@keyframes dash{to{stroke-dashoffset:0}}#mermaid-io2x2j7cpa8 .edge-thickness-normal{stroke-width:1px}#mermaid-io2x2j7cpa8 .edge-pattern-solid{stroke-dasharray:0}#mermaid-io2x2j7cpa8 .marker{fill:#999;stroke:#999}#mermaid-io2x2j7cpa8 .marker.cross{stroke:#999}#mermaid-io2x2j7cpa8 .label,#mermaid-io2x2j7cpa8 svg{font-family:ui-sans-serif,-apple-system,system-ui,Segoe UI,Helvetica}#mermaid-io2x2j7cpa8 svg{font-size:16px}#mermaid-io2x2j7cpa8 .label{color:#333}#mermaid-io2x2j7cpa8 .node circle,#mermaid-io2x2j7cpa8 .node path,#mermaid-io2x2j7cpa8 .node rect{fill:#fff;stroke:#ddd;stroke-width:1px}#mermaid-io2x2j7cpa8 .node .label{text-align:center}#mermaid-io2x2j7cpa8 .flowchart-link{stroke:#999;fill:none}#mermaid-io2x2j7cpa8 :root{--mermaid-font-family:&quot;trebuchet ms&quot;,verdana,arial,sans-serif}</style><marker id="mermaid-io2x2j7cpa8_flowchart-v2-pointEnd" class="marker flowchart-v2" orient="auto"><path d="m0 0 10 5-10 5z" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-io2x2j7cpa8_flowchart-v2-pointStart" class="marker flowchart-v2" orient="auto"><path d="m0 5 10 5V0z" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-io2x2j7cpa8_flowchart-v2-circleEnd" class="marker flowchart-v2" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-io2x2j7cpa8_flowchart-v2-circleStart" class="marker flowchart-v2" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width:1;stroke-dasharray:1,0"/></marker><marker id="mermaid-io2x2j7cpa8_flowchart-v2-crossEnd" class="marker cross flowchart-v2" orient="auto"><path d="m1 1 9 9m0-9-9 9" class="arrowMarkerPath" style="stroke-width:2;stroke-dasharray:1,0"/></marker><marker id="mermaid-io2x2j7cpa8_flowchart-v2-crossStart" class="marker cross flowchart-v2" orient="auto"><path d="m1 1 9 9m0-9-9 9" class="arrowMarkerPath" style="stroke-width:2;stroke-dasharray:1,0"/></marker><g class="root"><g class="edgePaths"><path id="L_A_B_0" marker-end="url(#mermaid-io2x2j7cpa8_flowchart-v2-pointEnd)" d="M353.844 86v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_A_B_0" data-points="W3sieCI6MzUzLjg0Mzc1LCJ5Ijo4Nn0seyJ4IjozNTMuODQzNzUsInkiOjExMX0seyJ4IjozNTMuODQzNzUsInkiOjEzNn1d"/><path id="L_B_C_0" marker-end="url(#mermaid-io2x2j7cpa8_flowchart-v2-pointEnd)" d="M353.844 214v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_B_C_0" data-points="W3sieCI6MzUzLjg0Mzc1LCJ5IjoyMTR9LHsieCI6MzUzLjg0Mzc1LCJ5IjoyMzl9LHsieCI6MzUzLjg0Mzc1LCJ5IjoyNjR9XQ=="/><path id="L_C_D_0" marker-end="url(#mermaid-io2x2j7cpa8_flowchart-v2-pointEnd)" d="M353.844 342v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_C_D_0" data-points="W3sieCI6MzUzLjg0Mzc1LCJ5IjozNDJ9LHsieCI6MzUzLjg0Mzc1LCJ5IjozNjd9LHsieCI6MzUzLjg0Mzc1LCJ5IjozOTJ9XQ=="/><path id="L_D_E_0" marker-end="url(#mermaid-io2x2j7cpa8_flowchart-v2-pointEnd)" d="m293.311 470-9.571 6.167c-9.572 6.166-28.714 18.5-38.286 30.166C235.883 518 235.883 529 235.883 534.5v5.5" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_D_E_0" data-points="W3sieCI6MjkzLjMxMTE2MzY1MTMxNTgsInkiOjQ3MH0seyJ4IjoyMzUuODgyODEyNSwieSI6NTA3fSx7IngiOjIzNS44ODI4MTI1LCJ5Ijo1NDR9XQ=="/><path id="L_E_F_0" marker-end="url(#mermaid-io2x2j7cpa8_flowchart-v2-pointEnd)" d="M235.883 622v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_E_F_0" data-points="W3sieCI6MjM1Ljg4MjgxMjUsInkiOjYyMn0seyJ4IjoyMzUuODgyODEyNSwieSI6NjQ3fSx7IngiOjIzNS44ODI4MTI1LCJ5Ijo2NzJ9XQ=="/><path id="L_F_G_0" marker-end="url(#mermaid-io2x2j7cpa8_flowchart-v2-pointEnd)" d="m170.074 750-10.405 6.167c-10.406 6.166-31.217 18.5-41.623 30.166S107.641 809 107.641 814.5v5.5" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_F_G_0" data-points="W3sieCI6MTcwLjA3NDMyMTU0NjA1MjYzLCJ5Ijo3NTB9LHsieCI6MTA3LjY0MDYyNSwieSI6Nzg3fSx7IngiOjEwNy42NDA2MjUsInkiOjgyNH1d"/><path id="L_G_H_0" marker-end="url(#mermaid-io2x2j7cpa8_flowchart-v2-pointEnd)" d="M107.641 902v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_G_H_0" data-points="W3sieCI6MTA3LjY0MDYyNSwieSI6OTAyfSx7IngiOjEwNy42NDA2MjUsInkiOjkyN30seyJ4IjoxMDcuNjQwNjI1LCJ5Ijo5NTJ9XQ=="/><path id="L_H_I_0" marker-end="url(#mermaid-io2x2j7cpa8_flowchart-v2-pointEnd)" d="M107.641 1030v46" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_H_I_0" data-points="W3sieCI6MTA3LjY0MDYyNSwieSI6MTAzMH0seyJ4IjoxMDcuNjQwNjI1LCJ5IjoxMDU1fSx7IngiOjEwNy42NDA2MjUsInkiOjEwODB9XQ=="/><path id="L_D_J_0" marker-end="url(#mermaid-io2x2j7cpa8_flowchart-v2-pointEnd)" d="m414.376 470 9.572 6.167c9.571 6.166 28.714 18.5 38.285 32.166C471.805 522 471.805 537 471.805 544.5v7.5" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_D_J_0" data-points="W3sieCI6NDE0LjM3NjMzNjM0ODY4NDIsInkiOjQ3MH0seyJ4Ijo0NzEuODA0Njg3NSwieSI6NTA3fSx7IngiOjQ3MS44MDQ2ODc1LCJ5Ijo1NTZ9XQ=="/><path id="L_F_K_0" marker-end="url(#mermaid-io2x2j7cpa8_flowchart-v2-pointEnd)" d="m301.691 750 10.406 6.167c10.406 6.166 31.217 18.5 41.622 32.166C364.125 802 364.125 817 364.125 824.5v7.5" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" data-edge="true" data-et="edge" data-id="L_F_K_0" data-points="W3sieCI6MzAxLjY5MTMwMzQ1Mzk0NzQsInkiOjc1MH0seyJ4IjozNjQuMTI1LCJ5Ijo3ODd9LHsieCI6MzY0LjEyNSwieSI6ODM2fV0="/></g><g class="nodes"><g id="flowchart-A-0" class="node default"><path d="M283.727 8H423.96v78H283.727z" class="basic label-container"/><rect class="label" transform="translate(313.727 23)"/></g><g id="flowchart-B-1" class="node default"><path d="M263.172 136h181.344v78H263.172z" class="basic label-container"/><rect class="label" transform="translate(293.172 151)"/></g><g id="flowchart-C-3" class="node default"><path d="M251.906 264H455.78v78H251.906z" class="basic label-container"/><rect class="label" transform="translate(281.906 279)"/></g><g id="flowchart-D-5" class="node default"><path d="M235.563 392h236.563v78H235.563z" class="basic label-container"/><rect class="label" transform="translate(265.563 407)"/></g><g id="flowchart-E-7" class="node default"><path d="M147.133 544h177.5v78h-177.5z" class="basic label-container"/><rect class="label" transform="translate(177.133 559)"/></g><g id="flowchart-F-9" class="node default"><path d="M136.71 672h198.345v78H136.71z" class="basic label-container"/><rect class="label" transform="translate(166.71 687)"/></g><g id="flowchart-G-11" class="node default"><path d="M9.899 824h195.484v78H9.899z" class="basic label-container"/><rect class="label" transform="translate(39.898 839)"/></g><g id="flowchart-H-13" class="node default"><path d="M8 952h199.28v78H8z" class="basic label-container"/><rect class="label" transform="translate(38 967)"/></g><g id="flowchart-I-15" class="node default"><path d="M9.688 1080h195.906v78H9.688z" class="basic label-container"/><rect class="label" transform="translate(39.688 1095)"/></g><g id="flowchart-J-17" class="node default"><path d="M374.633 556h194.344v54H374.633z" class="basic label-container"/><rect class="label" transform="translate(404.633 571)"/></g><g id="flowchart-K-19" class="node default"><path d="M255.383 836h217.484v54H255.383z" class="basic label-container"/><rect class="label" transform="translate(285.383 851)"/></g></g></g></svg>
 </div>
 
-**Sources:** [app/app.go365-369](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/app.go#L365-L369) [app/ante\_handler.go1-91](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/ante_handler.go#L1-L91)
+**Sources:** [app/app.go365-369](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/app.go#L365-L369) [app/ante\_handler.go1-91](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/ante_handler.go#L1-L91)
 
 ---
 
@@ -31,7 +31,7 @@ The transaction configuration is initialized during application setup:
 - **TxEncoder:** `txConfig.TxEncoder()` encodes transactions for transmission
 - **SignModes:** `authtx.DefaultSignModes` defines supported signature schemes (DIRECT, AMINO, etc.)
 
-**Sources:** [app/app.go358-369](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/app.go#L358-L369)
+**Sources:** [app/app.go358-369](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/app.go#L358-L369)
 
 ### Message Registration
 
@@ -47,7 +47,7 @@ All stakeibc messages are registered with the codec for proper serialization and
 | `MsgUpdateValidatorSharesExchRate` | Update validator exchange rate |
 | `MsgRestoreInterchainAccount` | Restore ICA channel |
 
-**Sources:** [x/stakeibc/types/codec.go12-38](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/codec.go#L12-L38) [x/stakeibc/types/codec.go40-69](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/codec.go#L40-L69)
+**Sources:** [x/stakeibc/types/codec.go12-38](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/codec.go#L12-L38) [x/stakeibc/types/codec.go40-69](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/codec.go#L40-L69)
 
 ---
 
@@ -84,7 +84,7 @@ The AnteHandler is a chain of decorators that validate transactions before execu
 - `wasmkeeper.LimitSimulationGasDecorator`: Limits gas for wasm contract simulations
 - `wasmkeeper.CountTXDecorator`: Tracks wasm transaction metrics
 
-**Sources:** [app/ante\_handler.go14-91](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/ante_handler.go#L14-L91)
+**Sources:** [app/ante\_handler.go14-91](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/ante_handler.go#L14-L91)
 
 ### AnteHandler Factory Function
 
@@ -96,7 +96,7 @@ func NewAnteHandler(options HandlerOptions) (sdk.AnteHandler, error)
 
 This function validates options (ensures required keepers are present) and chains decorators in the correct order. The order matters because later decorators may depend on state set by earlier ones.
 
-**Sources:** [app/ante\_handler.go14-91](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/ante_handler.go#L14-L91)
+**Sources:** [app/ante\_handler.go14-91](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/ante_handler.go#L14-L91)
 
 ---
 
@@ -112,13 +112,13 @@ After passing the AnteHandler, messages are routed to their respective handlers 
 
 Modules register their message servers during application initialization. The module manager coordinates this registration:
 
-**Sources:** [app/app.go326-331](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/app.go#L326-L331) [app/app.go696-899](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/app.go#L696-L899)
+**Sources:** [app/app.go326-331](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/app.go#L326-L331) [app/app.go696-899](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/app.go#L696-L899)
 
 ### MsgServiceRouter Configuration
 
 The `configurator` object provides the message service router to modules during initialization. Each module registers its message server descriptor, which maps message type URLs to handler methods.
 
-**Sources:** [x/stakeibc/types/codec.go68](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/codec.go#L68-L68)
+**Sources:** [x/stakeibc/types/codec.go68](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/codec.go#L68-L68)
 
 ---
 
@@ -144,7 +144,7 @@ func NewMsgServerImpl(keeper Keeper) types.MsgServer {
 }
 ```
 
-**Sources:** [x/stakeibc/keeper/msg\_server.go28-36](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L28-L36)
+**Sources:** [x/stakeibc/keeper/msg\_server.go28-36](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L28-L36)
 
 ### Example: LiquidStake Message Flow
 
@@ -158,7 +158,7 @@ func NewMsgServerImpl(keeper Keeper) types.MsgServer {
 8. **Event Emission:** Emits liquid stake event with details
 9. **Response:** Returns `MsgLiquidStakeResponse` with minted stToken amount
 
-**Sources:** [x/stakeibc/keeper/msg\_server.go1-1600](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L1-L1600)
+**Sources:** [x/stakeibc/keeper/msg\_server.go1-1600](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L1-L1600)
 
 ### Example: RedeemStake Message Flow
 
@@ -172,7 +172,7 @@ func NewMsgServerImpl(keeper Keeper) types.MsgServer {
 8. **Event Emission:** Emits redemption event
 9. **Response:** Returns `MsgRedeemStakeResponse`
 
-**Sources:** [x/stakeibc/keeper/msg\_server.go1-1600](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L1-L1600)
+**Sources:** [x/stakeibc/keeper/msg\_server.go1-1600](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L1-L1600)
 
 ---
 
@@ -205,7 +205,7 @@ func NewStakeibcProposalHandler(k keeper.Keeper) govtypes.Handler {
 - `AddValidatorsProposal`: Add validators to a host zone via governance
 - `ToggleLSMProposal`: Enable/disable Liquid Staking Module support for a host zone
 
-**Sources:** [x/stakeibc/handler.go95-107](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/handler.go#L95-L107) [x/stakeibc/types/codec.go63-66](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/codec.go#L63-L66)
+**Sources:** [x/stakeibc/handler.go95-107](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/handler.go#L95-L107) [x/stakeibc/types/codec.go63-66](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/codec.go#L63-L66)
 
 ---
 
@@ -231,7 +231,7 @@ strided tx stakeibc <command> [args] [flags]
 | `register-host-zone` | Register new host zone (admin) | `strided tx stakeibc register-host-zone [args]` |
 | `add-validators` | Add validators (admin) | `strided tx stakeibc add-validators cosmoshub-4 validators.json` |
 
-**Sources:** [x/stakeibc/client/cli/tx.go32-62](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L32-L62)
+**Sources:** [x/stakeibc/client/cli/tx.go32-62](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L32-L62)
 
 ### Command Implementation Pattern
 
@@ -245,7 +245,7 @@ Each CLI command follows this pattern:
 
 Example for `liquid-stake`:
 
-**Sources:** [x/stakeibc/client/cli/tx.go64-96](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L64-L96)
+**Sources:** [x/stakeibc/client/cli/tx.go64-96](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/client/cli/tx.go#L64-L96)
 
 ---
 
@@ -273,7 +273,7 @@ Each message type has a corresponding response type:
 - `MsgClaimUndelegatedTokensResponse`: Empty response
 - `MsgRegisterHostZoneResponse`: Empty response
 
-**Sources:** [x/stakeibc/types/tx.pb.go210-252](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/types/tx.pb.go#L210-L252)
+**Sources:** [x/stakeibc/types/tx.pb.go210-252](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/types/tx.pb.go#L210-L252)
 
 ### Transaction Events
 
@@ -294,7 +294,7 @@ Type: "liquid_stake"
 
 Events are emitted via `ctx.EventManager().EmitEvent()` in keeper methods.
 
-**Sources:** [app/app.go365-369](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/app.go#L365-L369)
+**Sources:** [app/app.go365-369](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/app.go#L365-L369)
 
 ---
 
@@ -314,4 +314,4 @@ Events are emitted via `ctx.EventManager().EmitEvent()` in keeper methods.
 4. **Atomic Execution:** All state changes within a transaction are atomic - either all succeed or all revert
 5. **Event-Driven Observability:** Events provide detailed transaction execution information for clients and indexers
 
-**Sources:** [app/ante\_handler.go14-91](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/ante_handler.go#L14-L91) [x/stakeibc/keeper/msg\_server.go28-36](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L28-L36) [x/stakeibc/handler.go17-92](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/handler.go#L17-L92)
+**Sources:** [app/ante\_handler.go14-91](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/ante_handler.go#L14-L91) [x/stakeibc/keeper/msg\_server.go28-36](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/msg_server.go#L28-L36) [x/stakeibc/handler.go17-92](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/handler.go#L17-L92)

@@ -22,7 +22,7 @@ All workflows are orchestrated through GitHub Actions and can be manually trigge
 
 **Diagram: Version Management Workflow Execution Flow**
 
-Sources: [.github/workflows/version.yml1-91](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/version.yml#L1-L91) [scripts/version.sh1-64](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh#L1-L64)
+Sources: [.github/workflows/version.yml1-91](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/version.yml#L1-L91) [scripts/version.sh1-64](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh#L1-L64)
 
 ### Version Update Script
 
@@ -49,7 +49,7 @@ for file in $(find $parent_directory -type f \( -name "*.go" -o -name "*.proto" 
 done
 ```
 
-Sources: [scripts/version.sh1-64](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/version.sh#L1-L64)
+Sources: [scripts/version.sh1-64](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/version.sh#L1-L64)
 
 ### GitHub Actions Integration
 
@@ -63,7 +63,7 @@ The workflow authenticates using `GH_ACTIONS_PAT` secret token and performs the 
 
 If the push operation fails, the workflow provides detailed troubleshooting instructions for token renewal in the `dev-stride` GitHub account.
 
-Sources: [.github/workflows/version.yml1-91](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/version.yml#L1-L91)
+Sources: [.github/workflows/version.yml1-91](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/version.yml#L1-L91)
 
 ## Changelog Generation Workflow
 
@@ -75,7 +75,7 @@ Sources: [.github/workflows/version.yml1-91](https://github.com/Stride-Labs/stri
 
 **Diagram: Changelog Generation Commit Classification Logic**
 
-Sources: [scripts/changelog.sh1-120](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh#L1-L120)
+Sources: [scripts/changelog.sh1-120](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh#L1-L120)
 
 ### On-Chain vs Off-Chain Detection
 
@@ -94,23 +94,23 @@ The changelog script distinguishes between changes that affect on-chain behavior
 - Build system changes
 - Development tooling improvements
 
-Sources: [scripts/changelog.sh30-62](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh#L30-L62)
+Sources: [scripts/changelog.sh30-62](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh#L30-L62)
 
 ### Changelog Format
 
 The generated changelog follows Keep a Changelog format with semantic versioning:
 
 ```
-## <FileRef file-url="https://github.com/Stride-Labs/stride/blob/fec6f9e4/v{VERSION}" undefined  file-path="v{VERSION}">Hii</FileRef> - YYYY-MM-DD
+## <FileRef file-url="https://github.com/moonyandfriends/stride/blob/fec6f9e4/v{VERSION}" undefined  file-path="v{VERSION}">Hii</FileRef> - YYYY-MM-DD
 
 ### On-Chain changes
 
-1. Description (<FileRef file-url="https://github.com/Stride-Labs/stride/blob/fec6f9e4/#PR_NUMBER" undefined  file-path="#PR_NUMBER">Hii</FileRef>)
-2. Description (<FileRef file-url="https://github.com/Stride-Labs/stride/blob/fec6f9e4/#PR_NUMBER" undefined  file-path="#PR_NUMBER">Hii</FileRef>)
+1. Description (<FileRef file-url="https://github.com/moonyandfriends/stride/blob/fec6f9e4/#PR_NUMBER" undefined  file-path="#PR_NUMBER">Hii</FileRef>)
+2. Description (<FileRef file-url="https://github.com/moonyandfriends/stride/blob/fec6f9e4/#PR_NUMBER" undefined  file-path="#PR_NUMBER">Hii</FileRef>)
 
 ### Off-Chain changes
 
-1. Description (<FileRef file-url="https://github.com/Stride-Labs/stride/blob/fec6f9e4/#PR_NUMBER" undefined  file-path="#PR_NUMBER">Hii</FileRef>)
+1. Description (<FileRef file-url="https://github.com/moonyandfriends/stride/blob/fec6f9e4/#PR_NUMBER" undefined  file-path="#PR_NUMBER">Hii</FileRef>)
 ```
 
 The script automatically:
@@ -120,7 +120,7 @@ The script automatically:
 - Maintains sequential numbering within each section
 - Inserts new version at designated marker: `<!-- GH ACTIONS TEMPLATE - INSERT NEW VERSION HERE -->`
 
-Sources: [CHANGELOG.md1-45](https://github.com/Stride-Labs/stride/blob/fec6f9e4/CHANGELOG.md#L1-L45) [scripts/changelog.sh96-114](https://github.com/Stride-Labs/stride/blob/fec6f9e4/scripts/changelog.sh#L96-L114)
+Sources: [CHANGELOG.md1-45](https://github.com/moonyandfriends/stride/blob/fec6f9e4/CHANGELOG.md#L1-L45) [scripts/changelog.sh96-114](https://github.com/moonyandfriends/stride/blob/fec6f9e4/scripts/changelog.sh#L96-L114)
 
 ### Workflow Execution
 
@@ -134,7 +134,7 @@ Sources: [CHANGELOG.md1-45](https://github.com/Stride-Labs/stride/blob/fec6f9e4/
 | 6. Push | Push to remote | N/A |
 | 7. Create PR | Submit via GitHub API | N/A |
 
-Sources: [.github/workflows/changelog.yml1-101](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/changelog.yml#L1-L101)
+Sources: [.github/workflows/changelog.yml1-101](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/changelog.yml#L1-L101)
 
 ## Upgrade Testing Infrastructure
 
@@ -148,7 +148,7 @@ The upgrade testing system uses Cosmovisor for automatic binary swapping during 
 
 **Diagram: Cosmovisor Upgrade Testing Binary Management**
 
-Sources: [dockernet/upgrades/README.md1-57](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/upgrades/README.md#L1-L57)
+Sources: [dockernet/upgrades/README.md1-57](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/upgrades/README.md#L1-L57)
 
 ### Upgrade Proposal Submission
 
@@ -165,7 +165,7 @@ The `submit_upgrade.sh` script automates the governance proposal process for tes
 
 Default upgrade height: `UPGRADE_HEIGHT=150`
 
-Sources: [dockernet/upgrades/submit\_upgrade.sh1-55](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/upgrades/submit_upgrade.sh#L1-L55)
+Sources: [dockernet/upgrades/submit\_upgrade.sh1-55](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/upgrades/submit_upgrade.sh#L1-L55)
 
 ### Upgrade Testing Workflow
 
@@ -175,7 +175,7 @@ Sources: [dockernet/upgrades/submit\_upgrade.sh1-55](https://github.com/Stride-L
 
 **Diagram: End-to-End Upgrade Testing Sequence**
 
-Sources: [dockernet/upgrades/README.md1-57](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/upgrades/README.md#L1-L57) [dockernet/upgrades/submit\_upgrade.sh1-55](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/upgrades/submit_upgrade.sh#L1-L55)
+Sources: [dockernet/upgrades/README.md1-57](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/upgrades/README.md#L1-L57) [dockernet/upgrades/submit\_upgrade.sh1-55](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/upgrades/submit_upgrade.sh#L1-L55)
 
 ## Upgrade Handler Testing
 
@@ -189,7 +189,7 @@ Upgrade handlers include comprehensive test suites that validate migrations:
 
 **Diagram: Upgrade Handler Test Pattern (v25 Example)**
 
-Sources: [app/upgrades/v25/upgrades\_test.go1-231](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades_test.go#L1-L231)
+Sources: [app/upgrades/v25/upgrades\_test.go1-231](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades_test.go#L1-L231)
 
 ### Migration Testing Strategy
 
@@ -210,7 +210,7 @@ Example test cases from v25 upgrade:
 | Celestia Inner Bounds | Celestia host zone at 1.2 RR | Inner bounds tightened to ±0.1% |
 | LSM Record Reset | Failed detokenization record | Status reset, amount decremented by 1 |
 
-Sources: [app/upgrades/v25/upgrades\_test.go47-230](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades_test.go#L47-L230)
+Sources: [app/upgrades/v25/upgrades\_test.go47-230](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades_test.go#L47-L230)
 
 ### Upgrade Handler Implementation
 
@@ -250,7 +250,7 @@ Common migration operations:
 - `AddValidators` - Register new validator set
 - `ExecuteProp{N}` - Execute community pool transfers
 
-Sources: [app/upgrades/v25/upgrades.go1-183](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L1-L183) [app/upgrades/v24/upgrades.go1-157](https://github.com/Stride-Labs/stride/blob/fec6f9e4/app/upgrades/v24/upgrades.go#L1-L157)
+Sources: [app/upgrades/v25/upgrades.go1-183](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v25/upgrades.go#L1-L183) [app/upgrades/v24/upgrades.go1-157](https://github.com/moonyandfriends/stride/blob/fec6f9e4/app/upgrades/v24/upgrades.go#L1-L157)
 
 ## Integration Test Automation
 
@@ -275,7 +275,7 @@ This workflow enables:
 - **Post-upgrade validation** - Tests run against new binary
 - **Continuity verification** - Ensure existing functionality preserved
 
-Sources: [dockernet/upgrades/README.md33-56](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/upgrades/README.md#L33-L56)
+Sources: [dockernet/upgrades/README.md33-56](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/upgrades/README.md#L33-L56)
 
 ## Security and Access Control
 
@@ -303,7 +303,7 @@ CI/CD workflows use `GH_ACTIONS_PAT` (Personal Access Token) for authenticated o
 
 Both version and changelog workflows include failure handlers that print detailed token renewal instructions.
 
-Sources: [.github/workflows/version.yml46-71](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/version.yml#L46-L71) [.github/workflows/changelog.yml54-81](https://github.com/Stride-Labs/stride/blob/fec6f9e4/.github/workflows/changelog.yml#L54-L81)
+Sources: [.github/workflows/version.yml46-71](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/version.yml#L46-L71) [.github/workflows/changelog.yml54-81](https://github.com/moonyandfriends/stride/blob/fec6f9e4/.github/workflows/changelog.yml#L54-L81)
 
 ## Best Practices
 
@@ -338,4 +338,4 @@ Before mainnet upgrade:
 5. Compare before/after state snapshots
 6. Document breaking changes in changelog
 
-Sources: [dockernet/upgrades/README.md1-57](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/upgrades/README.md#L1-L57) [CHANGELOG.md1-45](https://github.com/Stride-Labs/stride/blob/fec6f9e4/CHANGELOG.md#L1-L45)
+Sources: [dockernet/upgrades/README.md1-57](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/upgrades/README.md#L1-L57) [CHANGELOG.md1-45](https://github.com/moonyandfriends/stride/blob/fec6f9e4/CHANGELOG.md#L1-L45)

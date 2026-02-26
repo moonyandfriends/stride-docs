@@ -15,7 +15,7 @@ ICQ is essential for liquid staking operations because Stride needs to:
 - Monitor delegation amounts to calculate accurate redemption rates
 - Verify unbonding records to determine when tokens are claimable
 
-Sources: [README.md1-140](https://github.com/Stride-Labs/stride/blob/fec6f9e4/README.md#L1-L140) [x/interchainquery/keeper/keeper.go1-104](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/keeper.go#L1-L104)
+Sources: [README.md1-140](https://github.com/moonyandfriends/stride/blob/fec6f9e4/README.md#L1-L140) [x/interchainquery/keeper/keeper.go1-104](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/keeper.go#L1-L104)
 
 ## ICQ Architecture
 
@@ -31,7 +31,7 @@ The system consists of three main components:
 - **ICQ Relayer**: Off-chain process that reads query events, fetches data from host chains, and submits responses with proofs
 - **IBC Light Client**: Verifies cryptographic proofs to ensure response authenticity
 
-Sources: [x/interchainquery/keeper/keeper.go20-36](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/keeper.go#L20-L36) [x/interchainquery/keeper/msg\_server.go169-214](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/msg_server.go#L169-L214) [x/interchainquery/keeper/abci.go14-49](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/abci.go#L14-L49)
+Sources: [x/interchainquery/keeper/keeper.go20-36](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/keeper.go#L20-L36) [x/interchainquery/keeper/msg\_server.go169-214](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/msg_server.go#L169-L214) [x/interchainquery/keeper/abci.go14-49](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/abci.go#L14-L49)
 
 ## Query Lifecycle
 
@@ -52,7 +52,7 @@ Modules submit ICQ requests by calling `SubmitICQRequest` on the ICQ keeper. A q
 
 The keeper validates the query, generates a unique query ID, and stores it:
 
-Sources: [x/interchainquery/keeper/keeper.go52-87](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/keeper.go#L52-L87) [x/interchainquery/keeper/queries.go38-69](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/queries.go#L38-L69)
+Sources: [x/interchainquery/keeper/keeper.go52-87](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/keeper.go#L52-L87) [x/interchainquery/keeper/queries.go38-69](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/queries.go#L38-L69)
 
 ### 2. Event Emission
 
@@ -66,13 +66,13 @@ At the end of each block, the ICQ keeper's `EndBlocker` iterates through all pen
 
 The emitted event contains all information the relayer needs to execute the query: query ID, chain ID, connection ID, query type, and the encoded request data.
 
-Sources: [x/interchainquery/keeper/abci.go14-49](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/abci.go#L14-L49)
+Sources: [x/interchainquery/keeper/abci.go14-49](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/abci.go#L14-L49)
 
 ### 3. Relayer Query Execution
 
 The off-chain ICQ relayer (typically Hermes with ICQ support) listens for query events, executes queries against the host chain's RPC/gRPC endpoints, and obtains both the result data and a merkle proof of inclusion/exclusion:
 
-Sources: [dockernet/config.sh183-186](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/config.sh#L183-L186) [dockernet/docker-compose.yml182-186](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/docker-compose.yml#L182-L186)
+Sources: [dockernet/config.sh183-186](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/config.sh#L183-L186) [dockernet/docker-compose.yml182-186](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/docker-compose.yml#L182-L186)
 
 ### 4. Response Submission
 
@@ -83,7 +83,7 @@ The relayer submits a `MsgSubmitQueryResponse` transaction back to Stride contai
 - Merkle proof (for "key" queries)
 - Height at which the query was executed
 
-Sources: [x/interchainquery/keeper/msg\_server.go169-214](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/msg_server.go#L169-L214)
+Sources: [x/interchainquery/keeper/msg\_server.go169-214](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/msg_server.go#L169-L214)
 
 ### 5. Proof Verification
 
@@ -108,7 +108,7 @@ The verification ensures that:
 - The merkle proof chains to the consensus state's root hash
 - The data integrity is cryptographically guaranteed
 
-Sources: [x/interchainquery/keeper/msg\_server.go35-112](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/msg_server.go#L35-L112)
+Sources: [x/interchainquery/keeper/msg\_server.go35-112](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/msg_server.go#L35-L112)
 
 ### 6. Callback Invocation
 
@@ -122,7 +122,7 @@ After successful verification, the keeper invokes the registered callback handle
 
 The keeper iterates through all registered module callback handlers until it finds one that has registered the specified `CallbackId`, then invokes it with the query result data.
 
-Sources: [x/interchainquery/keeper/msg\_server.go137-166](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/msg_server.go#L137-L166) [x/interchainquery/keeper/keeper.go38-45](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/keeper.go#L38-L45)
+Sources: [x/interchainquery/keeper/msg\_server.go137-166](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/msg_server.go#L137-L166) [x/interchainquery/keeper/keeper.go38-45](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/keeper.go#L38-L45)
 
 ## Query Structure and Types
 
@@ -158,7 +158,7 @@ type Query struct {
 
 The query type determines whether proof verification is required. Queries ending in `/key` require merkle proofs, while `custom/*` queries do not.
 
-Sources: [x/interchainquery/keeper/queries.go23-69](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/queries.go#L23-L69)
+Sources: [x/interchainquery/keeper/queries.go23-69](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/queries.go#L23-L69)
 
 ## Timeout Handling
 
@@ -172,7 +172,7 @@ Queries can timeout if the relayer fails to respond within the specified duratio
 
 The retry policy deletes the old query and submits a new one with a fresh timeout and unique ID. This is useful for non-critical queries where eventual consistency is acceptable.
 
-Sources: [x/interchainquery/keeper/msg\_server.go114-135](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/msg_server.go#L114-L135) [x/interchainquery/keeper/keeper.go90-103](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/keeper.go#L90-L103)
+Sources: [x/interchainquery/keeper/msg\_server.go114-135](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/msg_server.go#L114-L135) [x/interchainquery/keeper/keeper.go90-103](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/keeper.go#L90-L103)
 
 ## Integration with StakeIBC
 
@@ -187,7 +187,7 @@ The `stakeibc` module is the primary consumer of ICQ functionality. While epoch-
 
 The callback module is set to `"stakeibc"` and various callback IDs identify the specific handler function to invoke when the query completes.
 
-Sources: [x/stakeibc/keeper/hooks.go1-183](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L1-L183)
+Sources: [x/stakeibc/keeper/hooks.go1-183](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/stakeibc/keeper/hooks.go#L1-L183)
 
 ## Query Relayer Infrastructure
 
@@ -195,7 +195,7 @@ Sources: [x/stakeibc/keeper/hooks.go1-183](https://github.com/Stride-Labs/stride
 
 The ICQ relayer runs as an off-chain process alongside standard IBC relayers. In Stride's dockernet testing environment, Hermes is configured with ICQ support:
 
-Sources: [dockernet/docker-compose.yml182-186](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/docker-compose.yml#L182-L186) [dockernet/config.sh1-634](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/config.sh#L1-L634)
+Sources: [dockernet/docker-compose.yml182-186](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/docker-compose.yml#L182-L186) [dockernet/config.sh1-634](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/config.sh#L1-L634)
 
 ### Relayer Operations
 
@@ -213,7 +213,7 @@ The relayer must have access to:
 - Host chain RPC/gRPC endpoints (to execute queries)
 - Sufficient tokens on Stride (to pay for transaction fees)
 
-Sources: [dockernet/src/start\_relayers.sh1-35](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/src/start_relayers.sh#L1-L35)
+Sources: [dockernet/src/start\_relayers.sh1-35](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/src/start_relayers.sh#L1-L35)
 
 ## Query ID Generation
 
@@ -228,7 +228,7 @@ This approach means identical queries (same module, connection, query type, and 
 
 For cases where unique queries are required (such as retries), the `forceUnique` flag can be set to append a monotonically increasing counter to the query key before hashing.
 
-Sources: [x/interchainquery/keeper/queries.go23-36](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/queries.go#L23-L36) [x/interchainquery/keeper/queries.go99-117](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/queries.go#L99-L117)
+Sources: [x/interchainquery/keeper/queries.go23-36](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/queries.go#L23-L36) [x/interchainquery/keeper/queries.go99-117](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/queries.go#L99-L117)
 
 ## Balance Query Result Handling
 
@@ -241,7 +241,7 @@ A special consideration exists for balance queries due to SDK version difference
 
 The function attempts Int unmarshaling first, and falls back to Coin unmarshaling if that fails. Empty query responses (indicating unregistered accounts) are treated as zero balances.
 
-Sources: [x/interchainquery/keeper/queries.go148-181](https://github.com/Stride-Labs/stride/blob/fec6f9e4/x/interchainquery/keeper/queries.go#L148-L181)
+Sources: [x/interchainquery/keeper/queries.go148-181](https://github.com/moonyandfriends/stride/blob/fec6f9e4/x/interchainquery/keeper/queries.go#L148-L181)
 
 ## Testing ICQ
 
@@ -259,4 +259,4 @@ make start-docker build=sgjotr
 
 Integration tests verify ICQ functionality indirectly through stakeibc operations that depend on successful queries, such as validator delegation and redemption rate updates.
 
-Sources: [dockernet/tests/integration\_tests.bats1-396](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L1-L396) [dockernet/README.md1-176](https://github.com/Stride-Labs/stride/blob/fec6f9e4/dockernet/README.md#L1-L176)
+Sources: [dockernet/tests/integration\_tests.bats1-396](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/tests/integration_tests.bats#L1-L396) [dockernet/README.md1-176](https://github.com/moonyandfriends/stride/blob/fec6f9e4/dockernet/README.md#L1-L176)
